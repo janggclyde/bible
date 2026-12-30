@@ -1,0 +1,2810 @@
+[
+  {
+    "id": "john-3-16-17",
+    "bookId": "john",
+    "bookName": "John",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 3,
+    "verseStart": 16,
+    "verseEnd": 17,
+    "vulgateChapter": 3,
+    "vulgateVerseStart": 16,
+    "vulgateVerseEnd": 17,
+    "mood": "kindness",
+    "mediaId": "art-annunciation",
+    "teaser": "St. Augustine · CCC 458",
+    "citation": {
+      "webce": "John 3:16–17",
+      "drb": "John 3:16–17",
+      "cpdv": "John 3:16–17"
+    },
+    "text": {
+      "webce": "For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life. For God didn’t send his Son into the world to judge the world, but that the world should be saved through him.",
+      "drb": "For God so loved the world, as to give his only begotten Son: that whosoever believeth in him may not perish, but may have life everlasting. For God sent not his Son into the world, to judge the world: but that the world may be saved by him.",
+      "cpdv": "For God so loved the world that he gave his only-begotten Son, so that all who believe in him may not perish, but may have eternal life. For God did not send his Son into the world, in order to judge the world, but in order that the world may be saved through him."
+    },
+    "ccc": [
+      {
+        "paragraph": 458,
+        "title": "The Word Became Flesh for Our Love",
+        "summary": "God sent His only Son so that we might know the boundless depth of His merciful love.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P1J.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "God loves each of us as if there were only one of us.",
+      "author": "St. Augustine of Hippo",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "matthew-11-28-30",
+    "bookId": "matthew",
+    "bookName": "Matthew",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 11,
+    "verseStart": 28,
+    "verseEnd": 30,
+    "vulgateChapter": 11,
+    "vulgateVerseStart": 28,
+    "vulgateVerseEnd": 30,
+    "mood": "comfort",
+    "mediaId": "art-good-shepherd",
+    "teaser": "St. Teresa · CCC 2606",
+    "citation": {
+      "webce": "Matthew 11:28–30",
+      "drb": "Matthew 11:28–30",
+      "cpdv": "Matthew 11:28–30"
+    },
+    "text": {
+      "webce": "“Come to me, all you who labor and are heavily burdened, and I will give you rest. Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls. For my yoke is easy, and my burden is light.”",
+      "drb": "Come to me all you that labor and are burdened, and I will refresh you. Take up my yoke upon you, and learn of me, because I am meek, and humble of heart: And you shall find rest to your souls. For my yoke is sweet and my burden light.",
+      "cpdv": "Come to me, all you who labor and have been burdened, and I will refresh you. Take my yoke upon you, and learn from me, for I am meek and humble of heart; and you shall find rest for your souls. For my yoke is sweet and my burden is light.”"
+    },
+    "ccc": [
+      {
+        "paragraph": 2606,
+        "title": "Come to Me, All Who Are Weary",
+        "summary": "Christ invites every burdened heart into the gentle rest of communion with the Father.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P93.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Let nothing disturb you, let nothing frighten you; God alone suffices.",
+      "author": "St. Teresa of Ávila",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "psalm-23-1-3",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 23,
+    "verseStart": 1,
+    "verseEnd": 3,
+    "vulgateChapter": 22,
+    "vulgateVerseStart": 1,
+    "vulgateVerseEnd": 3,
+    "mood": "peace",
+    "mediaId": "vid-candlelight",
+    "teaser": "St. Francis de Sales · CCC 754",
+    "citation": {
+      "webce": "Psalm 23:1–3",
+      "drb": "Psalm 22:1–3 (Ps 23)",
+      "cpdv": "Psalm 22:1–3 (Ps 23)"
+    },
+    "text": {
+      "webce": "The LORD is my shepherd; I shall lack nothing. He makes me lie down in green pastures. He leads me beside still waters. He restores my soul. He guides me in the paths of righteousness for his name’s sake.",
+      "drb": "The Lord ruleth me: and I shall want nothing. He hath set me in a place of pasture. He hath brought me up, on the water of refreshment: He hath converted my soul. He hath led me on the paths of justice, for his own name's sake.",
+      "cpdv": "The Lord directs me, and nothing will be lacking to me. He has settled me here, in a place of pasture. He has led me out to the water of refreshment. He has converted my soul. He has led me away on the paths of justice, for the sake of his name."
+    },
+    "ccc": [
+      {
+        "paragraph": 754,
+        "title": "Christ the Good Shepherd",
+        "summary": "The Lord Himself leads His flock to still waters, renewing the soul along paths of grace.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P27.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Do not look forward in fear to the changes of life; the very same everlasting Father who cares for you today will take care of you tomorrow.",
+      "author": "St. Francis de Sales",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "philippians-4-6-7",
+    "bookId": "philippians",
+    "bookName": "Philippians",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 4,
+    "verseStart": 6,
+    "verseEnd": 7,
+    "vulgateChapter": 4,
+    "vulgateVerseStart": 6,
+    "vulgateVerseEnd": 7,
+    "mood": "peace",
+    "mediaId": "vid-dawn-clouds",
+    "teaser": "St. Pio · CCC 2633",
+    "citation": {
+      "webce": "Philippians 4:6–7",
+      "drb": "Philippians 4:6–7",
+      "cpdv": "Philippians 4:6–7"
+    },
+    "text": {
+      "webce": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.",
+      "drb": "Be nothing solicitous: but in every thing, by prayer and supplication, with thanksgiving, let your petitions be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus.",
+      "cpdv": "Be anxious about nothing. But in all things, with prayer and supplication, with acts of thanksgiving, let your petitions be made known to God. And so shall the peace of God, which exceeds all understanding, guard your hearts and minds in Christ Jesus."
+    },
+    "ccc": [
+      {
+        "paragraph": 2633,
+        "title": "Peace Through Thanksgiving",
+        "summary": "Bringing our petitions with gratitude opens the heart to the peace of God beyond all understanding.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P99.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Pray, hope, and don't worry. Worry is useless. God is merciful and will hear your prayer.",
+      "author": "St. Pio of Pietrelcina",
+      "title": "Capuchin Friar"
+    }
+  },
+  {
+    "id": "jeremiah-29-11-12",
+    "bookId": "jeremiah",
+    "bookName": "Jeremiah",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 29,
+    "verseStart": 11,
+    "verseEnd": 12,
+    "vulgateChapter": 29,
+    "vulgateVerseStart": 11,
+    "vulgateVerseEnd": 12,
+    "mood": "hope",
+    "mediaId": "vid-golden-rays",
+    "teaser": "Julian · CCC 302",
+    "citation": {
+      "webce": "Jeremiah 29:11–12",
+      "drb": "Jeremias 29:11–12",
+      "cpdv": "Jeremiah 29:11–12"
+    },
+    "text": {
+      "webce": "For I know the thoughts that I think toward you,” says the LORD, “thoughts of peace, and not of evil, to give you hope and a future. You shall call on me, and you shall go and pray to me, and I will listen to you.",
+      "drb": "For I know the thoughts that I think towards you, saith the Lord, thoughts of peace, and not of affliction, to give you an end and patience. And you shall call upon me, and you shall go. and you shall pray to me, and I will hear you.",
+      "cpdv": "For I know the thoughts that I think over you, says the Lord: thoughts of peace and not of affliction, so that I may give you patience and an end. And you shall call upon me, and you shall go forth. And you shall pray to me, and I will heed you."
+    },
+    "ccc": [
+      {
+        "paragraph": 302,
+        "title": "Divine Providence",
+        "summary": "Creation unfolds in God's loving hands toward a future of peace and fulfillment.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P19.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "All shall be well, and all shall be well, and all manner of thing shall be well.",
+      "author": "Julian of Norwich",
+      "title": "Christian Mystic"
+    }
+  },
+  {
+    "id": "sirach-6-14-16",
+    "bookId": "sirach",
+    "bookName": "Sirach",
+    "testament": "OT",
+    "deuterocanonical": true,
+    "chapter": 6,
+    "verseStart": 14,
+    "verseEnd": 16,
+    "vulgateChapter": 6,
+    "vulgateVerseStart": 14,
+    "vulgateVerseEnd": 16,
+    "mood": "kindness",
+    "mediaId": "vid-olive-light",
+    "teaser": "St. Thomas Aquinas · CCC 1939",
+    "citation": {
+      "webce": "Sirach 6:14–16",
+      "drb": "Ecclesiasticus 6:14–16",
+      "cpdv": "Sirach 6:14–16"
+    },
+    "text": {
+      "webce": "A faithful friend is a strong defense. He who has found him has found a treasure. There is nothing that can be taken in exchange for a faithful friend. His excellency is beyond price. A faithful friend is a life-saving medicine. Those who fear the Lord will find him.",
+      "drb": "A faithful friend is a strong defence: and he that hath found him, hath found a treasure. Nothing can be compared to a faithful friend, and no weight of gold and silver is able to countervail the goodness of his fidelity. A faithful friend is the medicine of life and immortality: and they that fear the Lord, shall find him.",
+      "cpdv": "A faithful friend is a strong shelter, and whoever has found one has found a treasure. Nothing is comparable to a faithful friend, and no weight of silver or gold is worth more than the goodness of his fidelity. A faithful friend is a medicine for life and immortality; and those who fear the Lord will find one."
+    },
+    "ccc": [
+      {
+        "paragraph": 1939,
+        "title": "Solidarity and Friendship",
+        "summary": "Christian charity blossoms in faithful friendship, mutual support, and spiritual communion.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P6Q.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "There is nothing on this earth more to be prized than true friendship rooted in God.",
+      "author": "St. Thomas Aquinas",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "wisdom-11-24-26",
+    "bookId": "wisdom",
+    "bookName": "Wisdom",
+    "testament": "OT",
+    "deuterocanonical": true,
+    "chapter": 11,
+    "verseStart": 24,
+    "verseEnd": 26,
+    "vulgateChapter": 11,
+    "vulgateVerseStart": 24,
+    "vulgateVerseEnd": 26,
+    "mood": "kindness",
+    "mediaId": "vid-stained-glass",
+    "teaser": "St. Francis · CCC 301",
+    "citation": {
+      "webce": "Wisdom 11:24–26",
+      "drb": "Wisdom 11:24–26",
+      "cpdv": "Wisdom 11:24–26"
+    },
+    "text": {
+      "webce": "For you love all things that are, and abhor none of the things which you made; For you never would have formed anything if you hated it. How would anything have endured unless you had willed it? Or that which was not called by you, how would it have been preserved? But you spare all things, because they are yours, O Sovereign Lord, you who love the living.",
+      "drb": "But thou hast mercy upon all, because thou canst do all things, and overlookest the sins of men for the sake of repentance. For thou lovest all things that are, and hatest none of the things which thou hast made: for thou didst not appoint, or make any thing hating it. And how could any thing endure, if thou wouldst not? or be preserved, if not called by thee?",
+      "cpdv": "But you are merciful to all, because you can do all, and you dismiss the sins of man because of repentance. For you love all things that are, and you hate nothing of the things you have made; for you would not have created or established anything that you hated. For how could anything endure, except by your will? Or what, having been called by you not to exist, would be preserved?"
+    },
+    "ccc": [
+      {
+        "paragraph": 301,
+        "title": "God Sustains All Things in Love",
+        "summary": "Nothing exists except because God loves it and holds it in being with tender mercy.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P19.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Every creature is a word of God, spoken out of infinite goodness.",
+      "author": "St. Francis of Assisi",
+      "title": "Patron of Creation"
+    }
+  },
+  {
+    "id": "isaiah-41-10",
+    "bookId": "isaiah",
+    "bookName": "Isaiah",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 41,
+    "verseStart": 10,
+    "verseEnd": 10,
+    "vulgateChapter": 41,
+    "vulgateVerseStart": 10,
+    "vulgateVerseEnd": 10,
+    "mood": "courage",
+    "mediaId": "art-cathedral-light",
+    "teaser": "St. Catherine · CCC 1808",
+    "citation": {
+      "webce": "Isaiah 41:10",
+      "drb": "Isaias 41:10",
+      "cpdv": "Isaiah 41:10"
+    },
+    "text": {
+      "webce": "Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.",
+      "drb": "Fear not, for I am with thee: turn not aside, for I am thy God: I have strengthened thee, and have helped thee, and the right hand of my just one hath upheld thee.",
+      "cpdv": "Do not be afraid, for I am with you. Do not turn away, for I am your God. I have strengthened you, and I have assisted you, and the right hand of my just one has upheld you."
+    },
+    "ccc": [
+      {
+        "paragraph": 1808,
+        "title": "The Virtue of Fortitude",
+        "summary": "Fortitude gives firmness in difficulties and constancy in the pursuit of the good, trusting God's upholding hand.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P65.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Be who God meant you to be and you will set the world on fire.",
+      "author": "St. Catherine of Siena",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "1-corinthians-13-4-7",
+    "bookId": "1-corinthians",
+    "bookName": "1 Corinthians",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 13,
+    "verseStart": 4,
+    "verseEnd": 7,
+    "vulgateChapter": 13,
+    "vulgateVerseStart": 4,
+    "vulgateVerseEnd": 7,
+    "mood": "kindness",
+    "mediaId": "art-visitation",
+    "teaser": "St. John · CCC 1825",
+    "citation": {
+      "webce": "1 Corinthians 13:4–7",
+      "drb": "1 Corinthians 13:4–7",
+      "cpdv": "1 Corinthians 13:4–7"
+    },
+    "text": {
+      "webce": "Love is patient and is kind. Love doesn’t envy. Love doesn’t brag, is not proud, doesn’t behave itself inappropriately, doesn’t seek its own way, is not provoked, takes no account of evil; doesn’t rejoice in unrighteousness, but rejoices with the truth; bears all things, believes all things, hopes all things, and endures all things.",
+      "drb": "Charity is patient, is kind: charity envieth not, dealeth not perversely, is not puffed up, Is not ambitious, seeketh not her own, is not provoked to anger, thinketh no evil: Rejoiceth not in iniquity, but rejoiceth with the truth: Beareth all things, believeth all things, hopeth all things, endureth all things.",
+      "cpdv": "Charity is patient, is kind. Charity does not envy, does not act wrongly, is not inflated. Charity is not ambitious, does not seek for itself, is not provoked to anger, devises no evil. Charity does not rejoice over iniquity, but rejoices in truth. Charity suffers all, believes all, hopes all, endures all."
+    },
+    "ccc": [
+      {
+        "paragraph": 1825,
+        "title": "Charity Patient and Kind",
+        "summary": "Christ's love—patient, kind, enduring all things—is the heart and form of every Christian virtue.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "In the evening of life, we will be judged on love alone.",
+      "author": "St. John of the Cross",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "romans-8-28",
+    "bookId": "romans",
+    "bookName": "Romans",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 8,
+    "verseStart": 28,
+    "verseEnd": 28,
+    "vulgateChapter": 8,
+    "vulgateVerseStart": 28,
+    "vulgateVerseEnd": 28,
+    "mood": "hope",
+    "mediaId": "vid-golden-rays",
+    "teaser": "St. Thérèse · CCC 313",
+    "citation": {
+      "webce": "Romans 8:28",
+      "drb": "Romans 8:28",
+      "cpdv": "Romans 8:28"
+    },
+    "text": {
+      "webce": "We know that all things work together for good for those who love God, for those who are called according to his purpose.",
+      "drb": "And we know that to them that love God all things work together unto good: to such as, according to his purpose, are called to be saints.",
+      "cpdv": "And we know that, for those who love God, all things work together unto good, for those who, in accordance with his purpose, are called to be saints."
+    },
+    "ccc": [
+      {
+        "paragraph": 313,
+        "title": "God Works Good in All Things",
+        "summary": "In God's providence, even trials and detours are woven into grace for those who love Him.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P19.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Everything is grace.",
+      "author": "St. Thérèse of Lisieux",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "psalm-27-1",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 27,
+    "verseStart": 1,
+    "verseEnd": 1,
+    "vulgateChapter": 26,
+    "vulgateVerseStart": 1,
+    "vulgateVerseEnd": 1,
+    "mood": "courage",
+    "mediaId": "vid-candlelight",
+    "teaser": "St. John Paul II · CCC 2856",
+    "citation": {
+      "webce": "Psalm 27:1",
+      "drb": "Psalm 26:1 (Ps 27)",
+      "cpdv": "Psalm 26:1 (Ps 27)"
+    },
+    "text": {
+      "webce": "The LORD is my light and my salvation. Whom shall I fear? The LORD is the strength of my life. Of whom shall I be afraid?",
+      "drb": "The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life: of whom shall I be afraid?",
+      "cpdv": "The Lord is my light and my salvation, whom shall I fear? The Lord is the protector of my life, of whom shall I be afraid?"
+    },
+    "ccc": [
+      {
+        "paragraph": 2856,
+        "title": "The Lord Is My Light",
+        "summary": "Anchored in God as light and salvation, the believer faces every shadow with calm trust.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__PA6.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Do not be afraid! Open wide the doors for Christ.",
+      "author": "St. John Paul II",
+      "title": "Pope & Pastor"
+    }
+  },
+  {
+    "id": "luke-1-37-38",
+    "bookId": "luke",
+    "bookName": "Luke",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 1,
+    "verseStart": 37,
+    "verseEnd": 38,
+    "vulgateChapter": 1,
+    "vulgateVerseStart": 37,
+    "vulgateVerseEnd": 38,
+    "mood": "hope",
+    "mediaId": "art-annunciation",
+    "teaser": "St. Bernard · CCC 494",
+    "citation": {
+      "webce": "Luke 1:37–38",
+      "drb": "Luke 1:37–38",
+      "cpdv": "Luke 1:37–38"
+    },
+    "text": {
+      "webce": "For nothing spoken by God is impossible.” Mary said, “Behold, the servant of the Lord; let it be done to me according to your word.” Then the angel departed from her.",
+      "drb": "Because no word shall be impossible with God. And Mary said: Behold the handmaid of the Lord: be it done to me according to thy word. And the angel departed from her.",
+      "cpdv": "For no word will be impossible with God.” Then Mary said: “Behold, I am the handmaid of the Lord. Let it be done to me according to your word.” And the Angel departed from her."
+    },
+    "ccc": [
+      {
+        "paragraph": 494,
+        "title": "Mary's Fiat of Faith",
+        "summary": "Nothing is impossible with God; Mary's joyful 'yes' opens humanity to the miracle of grace.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P1K.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "In dangers, in doubts, in difficulties, think of Mary, call upon Mary.",
+      "author": "St. Bernard of Clairvaux",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "psalm-118-24",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 118,
+    "verseStart": 24,
+    "verseEnd": 24,
+    "vulgateChapter": 117,
+    "vulgateVerseStart": 24,
+    "vulgateVerseEnd": 24,
+    "mood": "joy",
+    "mediaId": "vid-dawn-clouds",
+    "teaser": "St. Philip Neri · CCC 1166",
+    "citation": {
+      "webce": "Psalm 118:24",
+      "drb": "Psalm 117:24 (Ps 118)",
+      "cpdv": "Psalm 117:24 (Ps 118)"
+    },
+    "text": {
+      "webce": "This is the day that the LORD has made. We will rejoice and be glad in it!",
+      "drb": "This is the day which the Lord hath made: let us be glad and rejoice therein.",
+      "cpdv": "This is the day that the Lord has made. Let us exult and rejoice in it."
+    },
+    "ccc": [
+      {
+        "paragraph": 1166,
+        "title": "The Day the Lord Has Made",
+        "summary": "Every day—and above all Sunday, the Day of the Resurrection—is a gift for rejoicing.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P39.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Cheerfulness strengthens the heart and makes us persevere in a good life.",
+      "author": "St. Philip Neri",
+      "title": "Apostle of Joy"
+    }
+  },
+  {
+    "id": "ephesians-4-32",
+    "bookId": "ephesians",
+    "bookName": "Ephesians",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 4,
+    "verseStart": 32,
+    "verseEnd": 32,
+    "vulgateChapter": 4,
+    "vulgateVerseStart": 32,
+    "vulgateVerseEnd": 32,
+    "mood": "kindness",
+    "mediaId": "art-holy-family",
+    "teaser": "St. Francis de Sales · CCC 2842",
+    "citation": {
+      "webce": "Ephesians 4:32",
+      "drb": "Ephesians 4:32",
+      "cpdv": "Ephesians 4:32"
+    },
+    "text": {
+      "webce": "And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you.",
+      "drb": "And be ye kind one to another: merciful, forgiving one another, even as God hath forgiven you in Christ.",
+      "cpdv": "And be kind and merciful to one another, forgiving one another, just as God has forgiven you in Christ."
+    },
+    "ccc": [
+      {
+        "paragraph": 2842,
+        "title": "Tenderhearted Forgiveness",
+        "summary": "Forgiving one another with kindness mirrors the boundless mercy God shows us in Christ.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__PA3.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Nothing is so strong as gentleness, nothing so gentle as real strength.",
+      "author": "St. Francis de Sales",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "tobit-4-7-8",
+    "bookId": "tobit",
+    "bookName": "Tobit",
+    "testament": "OT",
+    "deuterocanonical": true,
+    "chapter": 4,
+    "verseStart": 7,
+    "verseEnd": 8,
+    "vulgateChapter": 4,
+    "vulgateVerseStart": 7,
+    "vulgateVerseEnd": 8,
+    "mood": "kindness",
+    "mediaId": "vid-olive-light",
+    "teaser": "St. Francis · CCC 2447",
+    "citation": {
+      "webce": "Tobit 4:7–8",
+      "drb": "Tobias 4:7–8",
+      "cpdv": "Tobit 4:7–8"
+    },
+    "text": {
+      "webce": "Give alms from your possessions. When you give alms, don’t let your eye be envious. Don’t turn away your face from any poor man, and the face of God won’t be turned away from you. As your possessions are, give alms of it according to your abundance. If you have little, don’t be afraid to give alms according to that little;",
+      "drb": "Give alms out of thy substance, and turn not away thy face from any poor person: for so it shall come to pass that the face of the Lord shall not be turned from thee. According to thy ability be merciful.",
+      "cpdv": "Give alms from your substance, and do not turn away your face from any pauper. For so it shall be that neither will the face of the Lord be turned away from you. In whatever way that you are able, so shall you be merciful."
+    },
+    "ccc": [
+      {
+        "paragraph": 2447,
+        "title": "Works of Mercy",
+        "summary": "Generous, cheerful giving to the poor is among the purest expressions of love for God.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P8F.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "It is in giving that we receive; it is in pardoning that we are pardoned.",
+      "author": "St. Francis of Assisi",
+      "title": "Franciscan Peace Tradition"
+    }
+  },
+  {
+    "id": "philippians-4-13",
+    "bookId": "philippians",
+    "bookName": "Philippians",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 4,
+    "verseStart": 13,
+    "verseEnd": 13,
+    "vulgateChapter": 4,
+    "vulgateVerseStart": 13,
+    "vulgateVerseEnd": 13,
+    "mood": "courage",
+    "mediaId": "vid-golden-rays",
+    "teaser": "St. Thérèse · CCC 2074",
+    "citation": {
+      "webce": "Philippians 4:13",
+      "drb": "Philippians 4:13",
+      "cpdv": "Philippians 4:13"
+    },
+    "text": {
+      "webce": "I can do all things through Christ who strengthens me.",
+      "drb": "I can do all things in him who strengtheneth me.",
+      "cpdv": "Everything is possible in him who has strengthened me."
+    },
+    "ccc": [
+      {
+        "paragraph": 2074,
+        "title": "Strength in Christ",
+        "summary": "United with Christ like branches to the vine, we receive strength beyond our own limits.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P79.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Do small things with great love; Christ Himself supplies the strength.",
+      "author": "St. Thérèse of Lisieux",
+      "title": "Little Way of Trust"
+    }
+  },
+  {
+    "id": "psalm-34-8",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 34,
+    "verseStart": 8,
+    "verseEnd": 8,
+    "vulgateChapter": 33,
+    "vulgateVerseStart": 9,
+    "vulgateVerseEnd": 9,
+    "mood": "gratitude",
+    "mediaId": "vid-flowing-water",
+    "teaser": "St. John Chrysostom · CCC 1391",
+    "citation": {
+      "webce": "Psalm 34:8",
+      "drb": "Psalm 33:9 (Ps 34)",
+      "cpdv": "Psalm 33:9 (Ps 34)"
+    },
+    "text": {
+      "webce": "Oh taste and see that the LORD is good. Blessed is the man who takes refuge in him.",
+      "drb": "O taste, and see that the Lord is sweet: blessed is the man that hopeth in him.",
+      "cpdv": "Taste and see that the Lord is sweet. Blessed is the man who hopes in him."
+    },
+    "ccc": [
+      {
+        "paragraph": 1391,
+        "title": "Taste and See the Goodness of the Lord",
+        "summary": "In the Eucharist and in daily blessings, we taste the living goodness of our God.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P42.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Give thanks always, for gratitude awakens the heart to God's daily goodness.",
+      "author": "St. John Chrysostom",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "john-14-27",
+    "bookId": "john",
+    "bookName": "John",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 14,
+    "verseStart": 27,
+    "verseEnd": 27,
+    "vulgateChapter": 14,
+    "vulgateVerseStart": 27,
+    "vulgateVerseEnd": 27,
+    "mood": "peace",
+    "mediaId": "art-emmaus",
+    "teaser": "St. Augustine · CCC 2305",
+    "citation": {
+      "webce": "John 14:27",
+      "drb": "John 14:27",
+      "cpdv": "John 14:27"
+    },
+    "text": {
+      "webce": "Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don’t let your heart be troubled, neither let it be fearful.",
+      "drb": "Peace I leave with you: my peace I give unto you: not as the world giveth, do I give unto you. Let not your heart be troubled: nor let it be afraid.",
+      "cpdv": "Peace I leave for you; my Peace I give to you. Not in the way that the world gives, do I give to you. Do not let your heart be troubled, and let it not fear."
+    },
+    "ccc": [
+      {
+        "paragraph": 2305,
+        "title": "The Peace of Christ",
+        "summary": "Earthly peace is the image and fruit of the interior peace Christ gifts to His disciples.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P81.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Peace is the tranquility of order rooted in Christ.",
+      "author": "St. Augustine of Hippo",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "sirach-2-10-11",
+    "bookId": "sirach",
+    "bookName": "Sirach",
+    "testament": "OT",
+    "deuterocanonical": true,
+    "chapter": 2,
+    "verseStart": 10,
+    "verseEnd": 11,
+    "vulgateChapter": 2,
+    "vulgateVerseStart": 10,
+    "vulgateVerseEnd": 11,
+    "mood": "hope",
+    "mediaId": "vid-stained-glass",
+    "teaser": "St. Augustine · CCC 1818",
+    "citation": {
+      "webce": "Sirach 2:10–11",
+      "drb": "Ecclesiasticus 2:10–11",
+      "cpdv": "Sirach 2:10–11"
+    },
+    "text": {
+      "webce": "Look at the generations of old, and see: Who ever put his trust in the Lord, and was ashamed? Or who remained in his fear, and was forsaken? Or who called upon him, and he neglected him? For the Lord is full of compassion and mercy. He forgives sins and saves in time of affliction.",
+      "drb": "Ye that fear the Lord, love him, and your hearts shall be enlightened. My children behold the generations of men: and know ye that no one hath hoped in the Lord, and hath been confounded.",
+      "cpdv": "You who fear the Lord, love him. And your hearts will be illuminated. My sons, consider the nations of men, and know that not one of them hoped in the Lord and was confounded."
+    },
+    "ccc": [
+      {
+        "paragraph": 1818,
+        "title": "The Anchor of Hope",
+        "summary": "The Lord is compassionate and merciful, never abandoning those who place their trust in Him.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Trust the past to God's mercy, the present to God's love, and the future to God's providence.",
+      "author": "St. Augustine of Hippo",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "matthew-5-14-16",
+    "bookId": "matthew",
+    "bookName": "Matthew",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 5,
+    "verseStart": 14,
+    "verseEnd": 16,
+    "vulgateChapter": 5,
+    "vulgateVerseStart": 14,
+    "vulgateVerseEnd": 16,
+    "mood": "joy",
+    "mediaId": "art-cathedral-light",
+    "teaser": "St. Francis · CCC 782",
+    "citation": {
+      "webce": "Matthew 5:14–16",
+      "drb": "Matthew 5:14–16",
+      "cpdv": "Matthew 5:14–16"
+    },
+    "text": {
+      "webce": "“You are the light of the world. A city located on a hill can’t be hidden. Neither do you light a lamp and put it under a measuring basket, but on a stand; and it shines to all who are in the house. Even so, let your light shine before men, that they may see your good works and glorify your Father who is in heaven.",
+      "drb": "You are the light of the world. A city seated on a mountain cannot be hid. Neither do men light a candle and put it under a bushel, but upon a candlestick, that it may shine to all that are in the house. So let your light shine before men, that they may see your good works, and glorify your Father who is in heaven.",
+      "cpdv": "You are the light of the world. A city set on a mountain cannot be hidden. And they do not light a lamp and put it under a basket, but on a lampstand, so that it may shine to all who are in the house. So then, let your light shine in the sight of men, so that they may see your good works, and may glorify your Father, who is in heaven."
+    },
+    "ccc": [
+      {
+        "paragraph": 782,
+        "title": "Light of the World",
+        "summary": "Every disciple is called to let gentle goodness shine so others glimpse the Father's love.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P29.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Start by doing what is necessary, then what is possible, and suddenly you are doing the impossible.",
+      "author": "St. Francis of Assisi",
+      "title": "Witness of Joy"
+    }
+  },
+  {
+    "id": "romans-15-13",
+    "bookId": "romans",
+    "bookName": "Romans",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 15,
+    "verseStart": 13,
+    "verseEnd": 13,
+    "vulgateChapter": 15,
+    "vulgateVerseStart": 13,
+    "vulgateVerseEnd": 13,
+    "mood": "hope",
+    "mediaId": "vid-dawn-clouds",
+    "teaser": "St. Augustine · CCC 1820",
+    "citation": {
+      "webce": "Romans 15:13",
+      "drb": "Romans 15:13",
+      "cpdv": "Romans 15:13"
+    },
+    "text": {
+      "webce": "Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.",
+      "drb": "Now the God of hope fill you with all joy and peace in believing: that you may abound in hope and in the power of the Holy Ghost.",
+      "cpdv": "So may the God of hope fill you with every joy and with peace in believing, so that you may abound in hope and in the virtue of the Holy Spirit."
+    },
+    "ccc": [
+      {
+        "paragraph": 1820,
+        "title": "Abounding in Hope",
+        "summary": "Through the power of the Holy Spirit, Christian hope overflows with joy and deep peace.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Hope lifts the heart above today's horizon to God's faithful promise.",
+      "author": "St. Augustine of Hippo",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "psalm-46-10",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 46,
+    "verseStart": 10,
+    "verseEnd": 10,
+    "vulgateChapter": 45,
+    "vulgateVerseStart": 11,
+    "vulgateVerseEnd": 11,
+    "mood": "peace",
+    "mediaId": "vid-flowing-water",
+    "teaser": "St. Teresa · CCC 2717",
+    "citation": {
+      "webce": "Psalm 46:10",
+      "drb": "Psalm 45:11 (Ps 46)",
+      "cpdv": "Psalm 45:11 (Ps 46)"
+    },
+    "text": {
+      "webce": "“Be still, and know that I am God. I will be exalted among the nations. I will be exalted on the earth.”",
+      "drb": "Be still and see that I am God; I will be exalted among the nations, and I will be exalted in the earth.",
+      "cpdv": "Be empty, and see that I am God. I will be exalted among the peoples, and I will be exalted upon the earth."
+    },
+    "ccc": [
+      {
+        "paragraph": 2717,
+        "title": "Contemplative Stillness",
+        "summary": "Contemplative prayer is silent love—becoming still enough to know that God is near.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P9M.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "God is the friend of silence. See how nature—trees, flowers, grass—grows in silence.",
+      "author": "St. Teresa of Calcutta",
+      "title": "Missionary of Charity"
+    }
+  },
+  {
+    "id": "wisdom-3-1-3",
+    "bookId": "wisdom",
+    "bookName": "Wisdom",
+    "testament": "OT",
+    "deuterocanonical": true,
+    "chapter": 3,
+    "verseStart": 1,
+    "verseEnd": 3,
+    "vulgateChapter": 3,
+    "vulgateVerseStart": 1,
+    "vulgateVerseEnd": 3,
+    "mood": "comfort",
+    "mediaId": "art-nativity",
+    "teaser": "St. Ambrose · CCC 1020",
+    "citation": {
+      "webce": "Wisdom 3:1–3",
+      "drb": "Wisdom 3:1–3",
+      "cpdv": "Wisdom 3:1–3"
+    },
+    "text": {
+      "webce": "But the souls of the righteous are in the hand of God, and no torment will touch them. In the eyes of the foolish they seemed to have died. Their departure was considered a disaster, and their travel away from us ruin, but they are in peace.",
+      "drb": "But the souls of the just are in the hand of God, and the torment of death shall not touch them. In the sight of the unwise they seemed to die: and their departure was taken for misery: And their going away from us, for utter destruction: but they are in peace.",
+      "cpdv": "But the souls of the just are in the hand of God and no torment of death will touch them. In the eyes of the foolish, they seemed to die, and their departure was considered an affliction, and their going away from us, a banishment. Yet they are in peace."
+    },
+    "ccc": [
+      {
+        "paragraph": 1020,
+        "title": "Souls in the Hand of God",
+        "summary": "Those who walk in faith rest safely in the loving hand of God, where peace never fades.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P2M.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Those who rest in the hand of God have already stepped into dawn.",
+      "author": "St. Ambrose of Milan",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "joshua-1-9",
+    "bookId": "joshua",
+    "bookName": "Joshua",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 1,
+    "verseStart": 9,
+    "verseEnd": 9,
+    "vulgateChapter": 1,
+    "vulgateVerseStart": 9,
+    "vulgateVerseEnd": 9,
+    "mood": "courage",
+    "mediaId": "vid-golden-rays",
+    "teaser": "St. Teresa · CCC 1808",
+    "citation": {
+      "webce": "Joshua 1:9",
+      "drb": "Josue 1:9",
+      "cpdv": "Joshua 1:9"
+    },
+    "text": {
+      "webce": "Haven’t I commanded you? Be strong and courageous. Don’t be afraid. Don’t be dismayed, for the LORD your God is with you wherever you go.”",
+      "drb": "Behold I command thee, take courage, and be strong. Fear not, and be not dismayed: because the Lord thy God is with thee in all things whatsoever thou shalt go to.",
+      "cpdv": "Behold, I am instructing you. Be strengthened, and be steadfast. Do not dread, and do not fear. For the Lord your God is with you in all things, wherever you may go.”"
+    },
+    "ccc": [
+      {
+        "paragraph": 1808,
+        "title": "Be Strong and Courageous",
+        "summary": "Wherever your path leads today, the Lord walks with you and steadies your heart.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P65.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Patience obtains all things; whoever has God lacks nothing.",
+      "author": "St. Teresa of Ávila",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "1-thessalonians-5-16-18",
+    "bookId": "1-thessalonians",
+    "bookName": "1 Thessalonians",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 5,
+    "verseStart": 16,
+    "verseEnd": 18,
+    "vulgateChapter": 5,
+    "vulgateVerseStart": 16,
+    "vulgateVerseEnd": 18,
+    "mood": "gratitude",
+    "mediaId": "vid-dawn-clouds",
+    "teaser": "St. Gianna Beretta Molla · CCC 2638",
+    "citation": {
+      "webce": "1 Thessalonians 5:16–18",
+      "drb": "1 Thessalonians 5:16–18",
+      "cpdv": "1 Thessalonians 5:16–18"
+    },
+    "text": {
+      "webce": "Always rejoice. Pray without ceasing. In everything give thanks, for this is the will of God in Christ Jesus toward you.",
+      "drb": "Always rejoice. Pray without ceasing. In all things give thanks for this is the will of God in Christ Jesus concerning you all.",
+      "cpdv": "Rejoice always. Pray without ceasing. Give thanks in everything. For this is the will of God in Christ Jesus for all of you."
+    },
+    "ccc": [
+      {
+        "paragraph": 2638,
+        "title": "Give Thanks in All Circumstances",
+        "summary": "Every moment and every need can become an offering of thanksgiving to the Father.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P9A.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "The secret of happiness is to live moment by moment and to thank God for all that He sends.",
+      "author": "St. Gianna Beretta Molla",
+      "title": "Physician & Mother"
+    }
+  },
+  {
+    "id": "colossians-3-12-14",
+    "bookId": "colossians",
+    "bookName": "Colossians",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 3,
+    "verseStart": 12,
+    "verseEnd": 14,
+    "vulgateChapter": 3,
+    "vulgateVerseStart": 12,
+    "vulgateVerseEnd": 14,
+    "mood": "kindness",
+    "mediaId": "art-visitation",
+    "teaser": "St. Teresa · CCC 1827",
+    "citation": {
+      "webce": "Colossians 3:12–14",
+      "drb": "Colossians 3:12–14",
+      "cpdv": "Colossians 3:12–14"
+    },
+    "text": {
+      "webce": "Put on therefore, as God’s chosen ones, holy and beloved, a heart of compassion, kindness, lowliness, humility, and perseverance; bearing with one another, and forgiving each other, if any man has a complaint against any; even as Christ forgave you, so you also do. Above all these things, walk in love, which is the bond of perfection.",
+      "drb": "Put ye on therefore, as the elect of God, holy and beloved, the bowels of mercy, benignity, humility, modesty, patience: Bearing with one another and forgiving one another, if any have a complaint against another. Even as the Lord hath forgiven you, so do you also. But above all these things have charity, which is the bond of perfection.",
+      "cpdv": "Therefore, clothe yourselves like the elect of God: holy and beloved, with hearts of mercy, kindness, humility, modesty, and patience. Support one another, and, if anyone has a complaint against another, forgive one another. For just as the Lord has forgiven you, so also must you do. And above all these things have charity, which is the bond of perfection."
+    },
+    "ccc": [
+      {
+        "paragraph": 1827,
+        "title": "Clothed in Compassion and Love",
+        "summary": "Compassion, kindness, humility, and patience are bound together in perfection by charity.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Spread love everywhere you go. Let no one ever come to you without leaving happier.",
+      "author": "St. Teresa of Calcutta",
+      "title": "Witness of Mercy"
+    }
+  },
+  {
+    "id": "psalm-103-1-4",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 103,
+    "verseStart": 1,
+    "verseEnd": 4,
+    "vulgateChapter": 102,
+    "vulgateVerseStart": 1,
+    "vulgateVerseEnd": 4,
+    "mood": "gratitude",
+    "mediaId": "vid-golden-rays",
+    "teaser": "St. Benedict · CCC 2639",
+    "citation": {
+      "webce": "Psalm 103:1–4",
+      "drb": "Psalm 102:1–4 (Ps 103)",
+      "cpdv": "Psalm 102:1–4 (Ps 103)"
+    },
+    "text": {
+      "webce": "Praise the LORD, my soul! All that is within me, praise his holy name! Praise the LORD, my soul, and don’t forget all his benefits, who forgives all your sins, who heals all your diseases, who redeems your life from destruction, who crowns you with loving kindness and tender mercies,",
+      "drb": "Bless the Lord, O my soul: and let all that is within me bless his holy name. Bless the Lord, O my soul, and never forget all he hath done for thee. Who forgiveth all thy iniquities: who healeth all thy diseases. Who redeemeth thy life from destruction: who crowneth thee with mercy and compassion.",
+      "cpdv": "Bless the Lord, O my soul, and bless his holy name, all that is within me. Bless the Lord, O my soul, and do not forget all his recompenses. He forgives all your iniquities. He heals all your infirmities. He redeems your life from destruction. He crowns you with mercy and compassion."
+    },
+    "ccc": [
+      {
+        "paragraph": 2639,
+        "title": "Bless the Lord, O My Soul",
+        "summary": "Praise recognizes God for who He is—the One who crowns our lives with mercy and loving kindness.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P9B.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Begin every good work with thanksgiving, and mercy will brighten the whole day.",
+      "author": "St. Benedict of Nursia",
+      "title": "Father of Western Monasticism"
+    }
+  },
+  {
+    "id": "isaiah-40-31",
+    "bookId": "isaiah",
+    "bookName": "Isaiah",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 40,
+    "verseStart": 31,
+    "verseEnd": 31,
+    "vulgateChapter": 40,
+    "vulgateVerseStart": 31,
+    "vulgateVerseEnd": 31,
+    "mood": "courage",
+    "mediaId": "vid-dawn-clouds",
+    "teaser": "St. Francis de Sales · CCC 2657",
+    "citation": {
+      "webce": "Isaiah 40:31",
+      "drb": "Isaias 40:31",
+      "cpdv": "Isaiah 40:31"
+    },
+    "text": {
+      "webce": "but those who wait for the LORD will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.",
+      "drb": "But they that hope in the Lord shall renew their strength, they shall take wings as eagles, they shall run and not be weary, they shall walk and not faint.",
+      "cpdv": "But those who hope in the Lord will renew their strength. They will take up wings like eagles. They will run and not struggle. They will walk and not tire."
+    },
+    "ccc": [
+      {
+        "paragraph": 2657,
+        "title": "Renewed Strength in Hope",
+        "summary": "Waiting patiently upon the Lord renews weary strength and lifts the spirit as on eagles' wings.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P9E.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Grace renews the weary soul faster than effort alone ever could.",
+      "author": "St. Francis de Sales",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "john-15-9-12",
+    "bookId": "john",
+    "bookName": "John",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 15,
+    "verseStart": 9,
+    "verseEnd": 12,
+    "vulgateChapter": 15,
+    "vulgateVerseStart": 9,
+    "vulgateVerseEnd": 12,
+    "mood": "joy",
+    "mediaId": "art-good-shepherd",
+    "teaser": "St. Francis · CCC 1823",
+    "citation": {
+      "webce": "John 15:9–12",
+      "drb": "John 15:9–12",
+      "cpdv": "John 15:9–12"
+    },
+    "text": {
+      "webce": "Even as the Father has loved me, I also have loved you. Remain in my love. If you keep my commandments, you will remain in my love, even as I have kept my Father’s commandments and remain in his love. I have spoken these things to you, that my joy may remain in you, and that your joy may be made full. “This is my commandment, that you love one another, even as I have loved you.",
+      "drb": "As the Father hath loved me, I also have loved you. Abide in my love. If you keep my commandments, you shall abide in my love: as I also have kept my Father's commandments and do abide in his love. These things I have spoken to you, that my joy may be in you, and your joy may be filled. This is my commandment, that you love one another, as I have loved you.",
+      "cpdv": "As the Father has loved me, so I have loved you. Abide in my love. If you keep my precepts, you shall abide in my love, just as I also have kept my Father’s precepts and I abide in his love. These things I have spoken to you, so that my joy may be in you, and your joy may be fulfilled. This is my precept: that you love one another, just as I have loved you."
+    },
+    "ccc": [
+      {
+        "paragraph": 1823,
+        "title": "Remain in My Love",
+        "summary": "Jesus shares His own joy with us when we abide in His love and love one another.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Joy is the quiet echo of Christ dwelling in the soul.",
+      "author": "St. Francis of Assisi",
+      "title": "Canticle of the Sun"
+    }
+  },
+  {
+    "id": "psalm-121-1-2",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 121,
+    "verseStart": 1,
+    "verseEnd": 2,
+    "vulgateChapter": 120,
+    "vulgateVerseStart": 1,
+    "vulgateVerseEnd": 2,
+    "mood": "comfort",
+    "mediaId": "vid-dawn-clouds",
+    "teaser": "St. Ignatius · CCC 279",
+    "citation": {
+      "webce": "Psalm 121:1–2",
+      "drb": "Psalm 120:1–2 (Ps 121)",
+      "cpdv": "Psalm 120:1–2 (Ps 121)"
+    },
+    "text": {
+      "webce": "I will lift up my eyes to the hills. Where does my help come from? My help comes from the LORD, who made heaven and earth.",
+      "drb": "I have lifted up my eyes to the mountains, from whence help shall come to me. My help is from the Lord, who made heaven and earth.",
+      "cpdv": "A Canticle in steps. I have lifted up my eyes to the mountains; from thence help will come to me. My help is from the Lord, who made heaven and earth."
+    },
+    "ccc": [
+      {
+        "paragraph": 279,
+        "title": "Our Help Is in the Maker of Heaven",
+        "summary": "Lifting our eyes beyond immediate worries reminds us that the Creator of heaven and earth watches over us.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P18.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Lift your gaze toward heaven and remember who sustains every step.",
+      "author": "St. Ignatius of Loyola",
+      "title": "Spiritual Exercises"
+    }
+  },
+  {
+    "id": "proverbs-3-5-6",
+    "bookId": "proverbs",
+    "bookName": "Proverbs",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 3,
+    "verseStart": 5,
+    "verseEnd": 6,
+    "vulgateChapter": 3,
+    "vulgateVerseStart": 5,
+    "vulgateVerseEnd": 6,
+    "mood": "peace",
+    "mediaId": "vid-olive-light",
+    "teaser": "St. Francis de Sales · CCC 2828",
+    "citation": {
+      "webce": "Proverbs 3:5–6",
+      "drb": "Proverbs 3:5–6",
+      "cpdv": "Proverbs 3:5–6"
+    },
+    "text": {
+      "webce": "Trust in the LORD with all your heart, and don’t lean on your own understanding. In all your ways acknowledge him, and he will make your paths straight.",
+      "drb": "Have confidence in the Lord with all thy heart, and lean not upon thy own prudence. In all thy ways think on him, and he will direct thy steps.",
+      "cpdv": "Have confidence in the Lord with all your heart, and do not depend upon your own prudence. In all your ways, consider him, and he himself will direct your steps."
+    },
+    "ccc": [
+      {
+        "paragraph": 2828,
+        "title": "Trusting with All Your Heart",
+        "summary": "Filial trust surrenders anxious control and lets God gently straighten our paths.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__PA1.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "The soul that trusts in God walks peacefully even when the road bends.",
+      "author": "St. Francis de Sales",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "romans-8-38-39",
+    "bookId": "romans",
+    "bookName": "Romans",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 8,
+    "verseStart": 38,
+    "verseEnd": 39,
+    "vulgateChapter": 8,
+    "vulgateVerseStart": 38,
+    "vulgateVerseEnd": 39,
+    "mood": "comfort",
+    "mediaId": "art-resurrection",
+    "teaser": "St. Thérèse · CCC 604",
+    "citation": {
+      "webce": "Romans 8:38–39",
+      "drb": "Romans 8:38–39",
+      "cpdv": "Romans 8:38–39"
+    },
+    "text": {
+      "webce": "For I am persuaded that neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers, nor height, nor depth, nor any other created thing will be able to separate us from God’s love which is in Christ Jesus our Lord.",
+      "drb": "For I am sure that neither death, nor life, nor angels, nor principalities, nor powers, nor things present, nor things to come, nor might, Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God which is in Christ Jesus our Lord.",
+      "cpdv": "For I am certain that neither death, nor life, nor Angels, nor Principalities, nor Powers, nor the present things, nor the future things, nor strength, nor the heights, nor the depths, nor any other created thing, will be able to separate us from the love of God, which is in Christ Jesus our Lord."
+    },
+    "ccc": [
+      {
+        "paragraph": 604,
+        "title": "Inseparable from Christ's Love",
+        "summary": "Nothing in height or depth, past or future, can ever sever us from God's love in Christ Jesus.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P1O.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "God's tender mercy encircles you without limit and without end.",
+      "author": "St. Thérèse of Lisieux",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "luke-2-29-32",
+    "bookId": "luke",
+    "bookName": "Luke",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 2,
+    "verseStart": 29,
+    "verseEnd": 32,
+    "vulgateChapter": 2,
+    "vulgateVerseStart": 29,
+    "vulgateVerseEnd": 32,
+    "mood": "peace",
+    "mediaId": "art-nativity",
+    "teaser": "St. Cyril · CCC 529",
+    "citation": {
+      "webce": "Luke 2:29–32",
+      "drb": "Luke 2:29–32",
+      "cpdv": "Luke 2:29–32"
+    },
+    "text": {
+      "webce": "“Now you are releasing your servant, Master, according to your word, in peace; for my eyes have seen your salvation, which you have prepared before the face of all peoples; a light for revelation to the nations, and the glory of your people Israel.”",
+      "drb": "Now thou dost dismiss thy servant, O Lord, according to thy word in peace: Because my eyes have seen thy salvation, Which thou hast prepared before the face of all peoples: A light to the revelation of the Gentiles and the glory of thy people Israel.",
+      "cpdv": "“Now you may dismiss your servant in peace, O Lord, according to your word. For my eyes have seen your salvation, which you have prepared before the face of all peoples: the light of revelation to the nations and the glory of your people Israel.”"
+    },
+    "ccc": [
+      {
+        "paragraph": 529,
+        "title": "A Light for Revelation",
+        "summary": "Like Simeon holding the Christ Child, encountering Jesus brings deep peace and light to every nation.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P1L.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Christ is the true light shining softly into every expectant heart.",
+      "author": "St. Cyril of Alexandria",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "1-john-4-7-8",
+    "bookId": "1-john",
+    "bookName": "1 John",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 4,
+    "verseStart": 7,
+    "verseEnd": 8,
+    "vulgateChapter": 4,
+    "vulgateVerseStart": 7,
+    "vulgateVerseEnd": 8,
+    "mood": "kindness",
+    "mediaId": "art-holy-family",
+    "teaser": "St. Augustine · CCC 221",
+    "citation": {
+      "webce": "1 John 4:7–8",
+      "drb": "1 John 4:7–8",
+      "cpdv": "1 John 4:7–8"
+    },
+    "text": {
+      "webce": "Beloved, let’s love one another, for love is of God; and everyone who loves has been born of God and knows God. He who doesn’t love doesn’t know God, for God is love.",
+      "drb": "Dearly beloved, let us love one another: for charity is of God. And every one that loveth is born of God and knoweth God. He that loveth not knoweth not God: for God is charity.",
+      "cpdv": "Most beloved, let us love one another. For love is of God. And everyone who loves is born of God and knows God. Whoever does not love, does not know God. For God is love."
+    },
+    "ccc": [
+      {
+        "paragraph": 221,
+        "title": "God Is Love",
+        "summary": "God's very being is love; whenever we act in genuine kindness, we share in His own divine life.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P14.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Love, and do what you will—for from the root of love only good can spring.",
+      "author": "St. Augustine of Hippo",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "psalm-139-13-14",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 139,
+    "verseStart": 13,
+    "verseEnd": 14,
+    "vulgateChapter": 138,
+    "vulgateVerseStart": 13,
+    "vulgateVerseEnd": 14,
+    "mood": "gratitude",
+    "mediaId": "vid-stained-glass",
+    "teaser": "St. John Henry Newman · CCC 356",
+    "citation": {
+      "webce": "Psalm 139:13–14",
+      "drb": "Psalm 138:13–14 (Ps 139)",
+      "cpdv": "Psalm 138:13–14 (Ps 139)"
+    },
+    "text": {
+      "webce": "For you formed my inmost being. You knit me together in my mother’s womb. I will give thanks to you, for I am fearfully and wonderfully made. Your works are wonderful. My soul knows that very well.",
+      "drb": "For thou hast possessed my reins: thou hast protected me from my mother's womb. I will praise thee, for thou art fearfully magnified: wonderful are thy works, and my soul knoweth right well.",
+      "cpdv": "For you have possessed my temperament. You have supported me from the womb of my mother. I will confess to you, for you have been magnified terribly. Your works are miraculous, as my soul knows exceedingly well."
+    },
+    "ccc": [
+      {
+        "paragraph": 356,
+        "title": "Wonderfully Made",
+        "summary": "Every human person is uniquely known, willed, and wonderfully fashioned in God's image.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P1B.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "God has created me to do Him some definite service; I have my mission.",
+      "author": "St. John Henry Newman",
+      "title": "Cardinal & Theologian"
+    }
+  },
+  {
+    "id": "2-corinthians-12-9",
+    "bookId": "2-corinthians",
+    "bookName": "2 Corinthians",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 12,
+    "verseStart": 9,
+    "verseEnd": 9,
+    "vulgateChapter": 12,
+    "vulgateVerseStart": 9,
+    "vulgateVerseEnd": 9,
+    "mood": "courage",
+    "mediaId": "vid-candlelight",
+    "teaser": "St. Thérèse · CCC 2005",
+    "citation": {
+      "webce": "2 Corinthians 12:9",
+      "drb": "2 Corinthians 12:9",
+      "cpdv": "2 Corinthians 12:9"
+    },
+    "text": {
+      "webce": "He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me.",
+      "drb": "And he said to me: My grace is sufficient for thee: for power is made perfect in infirmity. Gladly therefore will I glory in my infirmities, that the power of Christ may dwell in me.",
+      "cpdv": "And he said to me: “My grace is sufficient for you. For virtue is perfected in weakness.” And so, willingly shall I glory in my weaknesses, so that the virtue of Christ may live within me."
+    },
+    "ccc": [
+      {
+        "paragraph": 2005,
+        "title": "Grace Sufficient in Weakness",
+        "summary": "God's grace does not wait for our perfection; His strength shines brightest precisely in our weakness.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P6Z.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "What matters in life is not great deeds, but great love—even from weak hands.",
+      "author": "St. Thérèse of Lisieux",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "galatians-5-22-23",
+    "bookId": "galatians",
+    "bookName": "Galatians",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 5,
+    "verseStart": 22,
+    "verseEnd": 23,
+    "vulgateChapter": 5,
+    "vulgateVerseStart": 22,
+    "vulgateVerseEnd": 23,
+    "mood": "joy",
+    "mediaId": "vid-olive-light",
+    "teaser": "St. Basil the Great · CCC 1832",
+    "citation": {
+      "webce": "Galatians 5:22–23",
+      "drb": "Galatians 5:22–23",
+      "cpdv": "Galatians 5:22–23"
+    },
+    "text": {
+      "webce": "But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith, gentleness, and self-control. Against such things there is no law.",
+      "drb": "But the fruit of the Spirit is, charity, joy, peace, patience, benignity, goodness, longanimity, Mildness, faith, modesty, continency, chastity. Against such there is no law.",
+      "cpdv": "But the fruit of the Spirit is charity, joy, peace, patience, kindness, goodness, forbearance, meekness, faith, modesty, abstinence, chastity. There is no law against such things."
+    },
+    "ccc": [
+      {
+        "paragraph": 1832,
+        "title": "Fruits of the Holy Spirit",
+        "summary": "Love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control are the firstfruits of eternal glory.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Where the Spirit breathes, gentleness and joy blossom naturally.",
+      "author": "St. Basil the Great",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "baruch-4-21-22",
+    "bookId": "baruch",
+    "bookName": "Baruch",
+    "testament": "OT",
+    "deuterocanonical": true,
+    "chapter": 4,
+    "verseStart": 21,
+    "verseEnd": 22,
+    "vulgateChapter": 4,
+    "vulgateVerseStart": 21,
+    "vulgateVerseEnd": 22,
+    "mood": "hope",
+    "mediaId": "vid-golden-rays",
+    "teaser": "St. Jerome · CCC 1817",
+    "citation": {
+      "webce": "Baruch 4:21–22",
+      "drb": "Baruch 4:21–22",
+      "cpdv": "Baruch 4:21–22"
+    },
+    "text": {
+      "webce": "Take courage, my children. Cry to God, and he will deliver you from the power and hand of the enemies. For I have trusted in the Everlasting, that he will save you; and joy has come to me from the Holy One, because of the mercy that will soon come to you from your Everlasting Savior.",
+      "drb": "Be of good comfort, my children, cry to the Lord, and he will deliver you out of the hand of the princes your enemies. For my hope is in the Eternal that he will save you: and joy is come upon me from the Holy One, because of the mercy which shall come to you from our everlasting Saviour.",
+      "cpdv": "Be ever more peaceful, sons. Cry out to the Lord, and he will rescue you from the hand of the hostile leaders. For I have placed my hope in your eternal salvation, and joy approaches me from the Holy One, over the mercy which will come to you by our eternal salvation."
+    },
+    "ccc": [
+      {
+        "paragraph": 1817,
+        "title": "Take Courage, My Children",
+        "summary": "Even in seasons of waiting, the Eternal One brings deliverance and everlasting joy.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Wait with cheerful courage; the Eternal One never forgets His promise.",
+      "author": "St. Jerome",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "matthew-5-3-8",
+    "bookId": "matthew",
+    "bookName": "Matthew",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 5,
+    "verseStart": 3,
+    "verseEnd": 8,
+    "vulgateChapter": 5,
+    "vulgateVerseStart": 3,
+    "vulgateVerseEnd": 8,
+    "mood": "kindness",
+    "mediaId": "art-sermon-mount",
+    "teaser": "St. Gregory · CCC 1716",
+    "citation": {
+      "webce": "Matthew 5:3–8",
+      "drb": "Matthew 5:3–8",
+      "cpdv": "Matthew 5:3–8"
+    },
+    "text": {
+      "webce": "“Blessed are the poor in spirit, for theirs is the Kingdom of Heaven. Blessed are those who mourn, for they shall be comforted. Blessed are the gentle, for they shall inherit the earth. Blessed are those who hunger and thirst for righteousness, for they shall be filled. Blessed are the merciful, for they shall obtain mercy. Blessed are the pure in heart, for they shall see God.",
+      "drb": "Blessed are the poor in spirit: for theirs is the kingdom of heaven. Blessed are the meek: for they shall possess the land. Blessed are they that mourn: for they shall be comforted. Blessed are they that hunger and thirst after justice: for they shall have their fill. Blessed are the merciful: for they shall obtain mercy. Blessed are the clean of heart: they shall see God.",
+      "cpdv": "“Blessed are the poor in spirit, for theirs is the kingdom of heaven. Blessed are the meek, for they shall possess the earth. Blessed are those who mourn, for they shall be consoled. Blessed are those who hunger and thirst for justice, for they shall be satisfied. Blessed are the merciful, for they shall obtain mercy. Blessed are the pure in heart, for they shall see God."
+    },
+    "ccc": [
+      {
+        "paragraph": 1716,
+        "title": "The Beatitudes",
+        "summary": "The Beatitudes are the heart of Jesus' preaching—illuminating the gentle, merciful path to true happiness.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P5H.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "The Beatitudes are the portrait of Christ Himself, drawn in mercy and peace.",
+      "author": "St. Gregory of Nyssa",
+      "title": "Church Father"
+    }
+  },
+  {
+    "id": "psalm-30-5",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 30,
+    "verseStart": 5,
+    "verseEnd": 5,
+    "vulgateChapter": 29,
+    "vulgateVerseStart": 6,
+    "vulgateVerseEnd": 6,
+    "mood": "hope",
+    "mediaId": "vid-dawn-clouds",
+    "teaser": "St. John Chrysostom · CCC 1821",
+    "citation": {
+      "webce": "Psalm 30:5",
+      "drb": "Psalm 29:6 (Ps 30)",
+      "cpdv": "Psalm 29:6 (Ps 30)"
+    },
+    "text": {
+      "webce": "For his anger is but for a moment. His favor is for a lifetime. Weeping may stay for the night, but joy comes in the morning.",
+      "drb": "For wrath is in his indignation; and life in his good will. In the evening weeping shall have place, and in the morning gladness.",
+      "cpdv": "For wrath is in his indignation, and life is in his will. Toward evening, weeping will linger, and toward morning, gladness."
+    },
+    "ccc": [
+      {
+        "paragraph": 1821,
+        "title": "Joy Comes in the Morning",
+        "summary": "Christian hope knows that weeping may endure for a night, yet God's dawn of joy always arrives.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Every night of sorrow is already moving toward Easter morning.",
+      "author": "St. John Chrysostom",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "proverbs-16-24",
+    "bookId": "proverbs",
+    "bookName": "Proverbs",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 16,
+    "verseStart": 24,
+    "verseEnd": 24,
+    "vulgateChapter": 16,
+    "vulgateVerseStart": 24,
+    "vulgateVerseEnd": 24,
+    "mood": "kindness",
+    "mediaId": "vid-olive-light",
+    "teaser": "St. Teresa · CCC 2477",
+    "citation": {
+      "webce": "Proverbs 16:24",
+      "drb": "Proverbs 16:24",
+      "cpdv": "Proverbs 16:24"
+    },
+    "text": {
+      "webce": "Pleasant words are a honeycomb, sweet to the soul, and health to the bones.",
+      "drb": "Well ordered words are as a honeycomb: sweet to the soul, and health to the bones.",
+      "cpdv": "Careful words are a honeycomb: sweet to the soul and healthful to the bones."
+    },
+    "ccc": [
+      {
+        "paragraph": 2477,
+        "title": "Gentle Words That Heal",
+        "summary": "Respecting others' dignity begins with speech that builds up, comforts, and heals like honey.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P8K.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Kind words can be short and easy to speak, but their echoes are truly endless.",
+      "author": "St. Teresa of Calcutta",
+      "title": "Apostle of Kindness"
+    }
+  },
+  {
+    "id": "lamentations-3-22-23",
+    "bookId": "lamentations",
+    "bookName": "Lamentations",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 3,
+    "verseStart": 22,
+    "verseEnd": 23,
+    "vulgateChapter": 3,
+    "vulgateVerseStart": 22,
+    "vulgateVerseEnd": 23,
+    "mood": "hope",
+    "mediaId": "vid-dawn-clouds",
+    "teaser": "St. Josemaría Escrivá · CCC 211",
+    "citation": {
+      "webce": "Lamentations 3:22–23",
+      "drb": "Lamentations 3:22–23",
+      "cpdv": "Lamentations 3:22–23"
+    },
+    "text": {
+      "webce": "It is because of the LORD’s loving kindnesses that we are not consumed, because his mercies don’t fail. They are new every morning. Great is your faithfulness.",
+      "drb": "Heth. The mercies of the Lord that we are not consumed: because his commiserations have not failed. Heth. They are new every morning, great is thy faithfulness.",
+      "cpdv": "HETH. By the mercies of the Lord, we are not consumed. For his compassion has not passed away. HETH. I know it at first light; great is your faithfulness."
+    },
+    "ccc": [
+      {
+        "paragraph": 211,
+        "title": "Mercies New Every Morning",
+        "summary": "God's steadfast love never runs dry; every sunrise brings a fresh beginning in His mercy.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P14.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Every morning is a fresh beginning in the quiet mercy of God.",
+      "author": "St. Josemaría Escrivá",
+      "title": "Pastor & Preacher"
+    }
+  },
+  {
+    "id": "1-peter-5-7",
+    "bookId": "1-peter",
+    "bookName": "1 Peter",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 5,
+    "verseStart": 7,
+    "verseEnd": 7,
+    "vulgateChapter": 5,
+    "vulgateVerseStart": 7,
+    "vulgateVerseEnd": 7,
+    "mood": "comfort",
+    "mediaId": "vid-flowing-water",
+    "teaser": "St. Philip Neri · CCC 305",
+    "citation": {
+      "webce": "1 Peter 5:7",
+      "drb": "1 Peter 5:7",
+      "cpdv": "1 Peter 5:7"
+    },
+    "text": {
+      "webce": "casting all your worries on him, because he cares for you.",
+      "drb": "Casting all your care upon him, for he hath care of you.",
+      "cpdv": "Cast all your cares upon him, for he takes care of you."
+    },
+    "ccc": [
+      {
+        "paragraph": 305,
+        "title": "Cast All Your Anxiety on Him",
+        "summary": "Jesus asks for childlike abandonment to the Father who cares for the tiniest needs of His children.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P19.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Cast yourself into the arms of God; He will carry what feels too heavy for you.",
+      "author": "St. Philip Neri",
+      "title": "Apostle of Joy"
+    }
+  },
+  {
+    "id": "psalm-91-1-2",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 91,
+    "verseStart": 1,
+    "verseEnd": 2,
+    "vulgateChapter": 90,
+    "vulgateVerseStart": 1,
+    "vulgateVerseEnd": 2,
+    "mood": "comfort",
+    "mediaId": "vid-candlelight",
+    "teaser": "St. Basil the Great · CCC 336",
+    "citation": {
+      "webce": "Psalm 91:1–2",
+      "drb": "Psalm 90:1–2 (Ps 91)",
+      "cpdv": "Psalm 90:1–2 (Ps 91)"
+    },
+    "text": {
+      "webce": "He who dwells in the secret place of the Most High will rest in the shadow of the Almighty. I will say of the LORD, “He is my refuge and my fortress; my God, in whom I trust.”",
+      "drb": "He that dwelleth in the aid of the most High, shall abide under the protection of the God of Jacob. He shall say to the Lord: Thou art my protector, and my refuge: my God, in him will I trust.",
+      "cpdv": "Whoever dwells with the assistance of the Most High will abide in the protection of the God of heaven. He will say to the Lord, “You are my supporter and my refuge.” My God, I will hope in him."
+    },
+    "ccc": [
+      {
+        "paragraph": 336,
+        "title": "Shelter of the Most High",
+        "summary": "From beginning to end, human life is surrounded by God's watchful care and guardian angels.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P1A.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Beside each believer stands an angel as protector and shepherd leading them to life.",
+      "author": "St. Basil the Great",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "micah-6-8",
+    "bookId": "micah",
+    "bookName": "Micah",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 6,
+    "verseStart": 8,
+    "verseEnd": 8,
+    "vulgateChapter": 6,
+    "vulgateVerseStart": 8,
+    "vulgateVerseEnd": 8,
+    "mood": "kindness",
+    "mediaId": "vid-olive-light",
+    "teaser": "St. Bernard · CCC 2419",
+    "citation": {
+      "webce": "Micah 6:8",
+      "drb": "Micheas 6:8",
+      "cpdv": "Micah 6:8"
+    },
+    "text": {
+      "webce": "He has shown you, O man, what is good. What does the LORD require of you, but to act justly, to love mercy, and to walk humbly with your God?",
+      "drb": "I will shew thee, O man, what is good, and what the Lord requireth of thee: Verily to do judgment, and to love mercy, and to walk solicitous with thy God.",
+      "cpdv": "I will reveal to you, O man, what is good, and what the Lord requires from you, and how to act with judgment, and to love mercy, and to walk carefully with your God."
+    },
+    "ccc": [
+      {
+        "paragraph": 2419,
+        "title": "Act Justly, Love Mercy, Walk Humbly",
+        "summary": "True holiness unites justice, tender mercy, and humble companionship with God.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P8B.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Humility walks gently with God and opens the heart to mercy.",
+      "author": "St. Bernard of Clairvaux",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "john-16-33",
+    "bookId": "john",
+    "bookName": "John",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 16,
+    "verseStart": 33,
+    "verseEnd": 33,
+    "vulgateChapter": 16,
+    "vulgateVerseStart": 33,
+    "vulgateVerseEnd": 33,
+    "mood": "courage",
+    "mediaId": "art-resurrection",
+    "teaser": "St. Augustine · CCC 655",
+    "citation": {
+      "webce": "John 16:33",
+      "drb": "John 16:33",
+      "cpdv": "John 16:33"
+    },
+    "text": {
+      "webce": "I have told you these things, that in me you may have peace. In the world you have trouble; but cheer up! I have overcome the world.”",
+      "drb": "These things I have spoken to you, that in me you may have peace. In the world you shall have distress. But have confidence. I have overcome the world.",
+      "cpdv": "These things I have spoken to you, so that you may have peace in me. In the world, you will have difficulties. But have confidence: I have overcome the world.”"
+    },
+    "ccc": [
+      {
+        "paragraph": 655,
+        "title": "Take Heart, I Have Overcome",
+        "summary": "Christ's Resurrection is the triumph of hope that empowers our peace amid every earthly storm.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P1S.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "We are an Easter people, and Alleluia is our song.",
+      "author": "St. Augustine of Hippo",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "psalm-100-1-5",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 100,
+    "verseStart": 1,
+    "verseEnd": 5,
+    "vulgateChapter": 99,
+    "vulgateVerseStart": 1,
+    "vulgateVerseEnd": 5,
+    "mood": "gratitude",
+    "mediaId": "vid-golden-rays",
+    "teaser": "St. Augustine · CCC 2639",
+    "citation": {
+      "webce": "Psalm 100:1–5",
+      "drb": "Psalm 99:1–5 (Ps 100)",
+      "cpdv": "Psalm 99:1–5 (Ps 100)"
+    },
+    "text": {
+      "webce": "Shout for joy to the LORD, all you lands! Serve the LORD with gladness. Come before his presence with singing. Know that the LORD, he is God. It is he who has made us, and we are his. We are his people, and the sheep of his pasture. Enter into his gates with thanksgiving, and into his courts with praise. Give thanks to him, and bless his name. For the LORD is good. His loving kindness endures forever, his faithfulness to all generations.",
+      "drb": "Sing joyfully to God, all the earth: serve ye the Lord with gladness. Come in before his presence with exceeding great joy. Know ye that the Lord he is God: he made us, and not we ourselves. We are his people and the sheep of his pasture. Go ye into his gates with praise, into his courts with hymns: and give glory to him. Praise ye his name: For the Lord is sweet, his mercy endureth for ever, and his truth to generation and generation.",
+      "cpdv": "Shout joyfully to God, all the earth. Serve the Lord with rejoicing. Enter into his sight in exultation. Know that the Lord himself is God. He made us, and we ourselves did not. We are his people and the sheep of his pasture. Enter his gates with confession, his courts with hymns, and acknowledge him. Praise his name. For the Lord is sweet, his mercy is in eternity, and his truth is from generation to generation."
+    },
+    "ccc": [
+      {
+        "paragraph": 2639,
+        "title": "Enter His Gates with Thanksgiving",
+        "summary": "Joyful worship overflows when we remember that the Lord is good and His kindness endures forever.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P9B.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "He who sings prays twice.",
+      "author": "St. Augustine of Hippo",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "ephesians-2-10",
+    "bookId": "ephesians",
+    "bookName": "Ephesians",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 2,
+    "verseStart": 10,
+    "verseEnd": 10,
+    "vulgateChapter": 2,
+    "vulgateVerseStart": 10,
+    "vulgateVerseEnd": 10,
+    "mood": "joy",
+    "mediaId": "vid-stained-glass",
+    "teaser": "St. John Henry Newman · CCC 1996",
+    "citation": {
+      "webce": "Ephesians 2:10",
+      "drb": "Ephesians 2:10",
+      "cpdv": "Ephesians 2:10"
+    },
+    "text": {
+      "webce": "For we are his workmanship, created in Christ Jesus for good works, which God prepared before that we would walk in them.",
+      "drb": "For we are his workmanship, created in Christ Jesus in good works, which God hath prepared that we should walk in them.",
+      "cpdv": "For we are his handiwork, created in Christ Jesus for the good works which God has prepared and in which we should walk."
+    },
+    "ccc": [
+      {
+        "paragraph": 1996,
+        "title": "God's Handiwork in Christ",
+        "summary": "Grace recreates us as God's own artwork, crafted for good works of beauty and kindness.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P6Z.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Each soul is a unique masterpiece shaped by grace for goodness.",
+      "author": "St. John Henry Newman",
+      "title": "Meditations & Devotions"
+    }
+  },
+  {
+    "id": "isaiah-43-1-2",
+    "bookId": "isaiah",
+    "bookName": "Isaiah",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 43,
+    "verseStart": 1,
+    "verseEnd": 2,
+    "vulgateChapter": 43,
+    "vulgateVerseStart": 1,
+    "vulgateVerseEnd": 2,
+    "mood": "comfort",
+    "mediaId": "vid-flowing-water",
+    "teaser": "St. Catherine · CCC 2158",
+    "citation": {
+      "webce": "Isaiah 43:1–2",
+      "drb": "Isaias 43:1–2",
+      "cpdv": "Isaiah 43:1–2"
+    },
+    "text": {
+      "webce": "But now the LORD who created you, Jacob, and he who formed you, Israel, says: “Don’t be afraid, for I have redeemed you. I have called you by your name. You are mine. When you pass through the waters, I will be with you, and through the rivers, they will not overflow you. When you walk through the fire, you will not be burned, and flame will not scorch you.",
+      "drb": "And now thus saith the Lord that created thee, O Jacob, and formed thee, O Israel: Fear not, for I have redeemed thee, and called thee by thy name: thou art mine. When thou shalt pass through the waters, I will be with thee, and the rivers shall not cover thee: when thou shalt walk in the fire, thou shalt not be burnt, and the flames shall not burn in thee:",
+      "cpdv": "And now thus says the Lord who created you, O Jacob, and who formed you, O Israel: Do not be afraid. For I have redeemed you, and I have called you by your name. You are mine. When you pass through the waters, I will be with you, and the rivers will not cover you. When you walk through fire, you will not be burned, and the flames will not scorch you."
+    },
+    "ccc": [
+      {
+        "paragraph": 2158,
+        "title": "Called by Name",
+        "summary": "God calls each person by name; through deep waters and trials, you are precious and never alone.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P7L.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "You are precious in God's sight; He calls your name in tenderness.",
+      "author": "St. Catherine of Siena",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "2-timothy-1-7",
+    "bookId": "2-timothy",
+    "bookName": "2 Timothy",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 1,
+    "verseStart": 7,
+    "verseEnd": 7,
+    "vulgateChapter": 1,
+    "vulgateVerseStart": 7,
+    "vulgateVerseEnd": 7,
+    "mood": "courage",
+    "mediaId": "art-cathedral-light",
+    "teaser": "St. Thomas Aquinas · CCC 1831",
+    "citation": {
+      "webce": "2 Timothy 1:7",
+      "drb": "2 Timothy 1:7",
+      "cpdv": "2 Timothy 1:7"
+    },
+    "text": {
+      "webce": "For God didn’t give us a spirit of fear, but of power, love, and self-control.",
+      "drb": "For God hath not given us the spirit of fear: but of power and of love and of sobriety.",
+      "cpdv": "For God has not given us a spirit of fear, but of virtue, and of love, and of self-restraint."
+    },
+    "ccc": [
+      {
+        "paragraph": 1831,
+        "title": "Spirit of Power, Love, and Self-Control",
+        "summary": "The Holy Spirit replaces timidity with quiet strength, generous love, and a sound mind.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "True courage is quiet love refusing to yield to fear.",
+      "author": "St. Thomas Aquinas",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "psalm-37-4-5",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 37,
+    "verseStart": 4,
+    "verseEnd": 5,
+    "vulgateChapter": 36,
+    "vulgateVerseStart": 4,
+    "vulgateVerseEnd": 5,
+    "mood": "joy",
+    "mediaId": "vid-dawn-clouds",
+    "teaser": "St. Augustine · CCC 2541",
+    "citation": {
+      "webce": "Psalm 37:4–5",
+      "drb": "Psalm 36:4–5 (Ps 37)",
+      "cpdv": "Psalm 36:4–5 (Ps 37)"
+    },
+    "text": {
+      "webce": "Also delight yourself in the LORD, and he will give you the desires of your heart. Commit your way to the LORD. Trust also in him, and he will do this:",
+      "drb": "Delight in the Lord, and he will give thee the requests of thy heart. Commit thy way to the Lord, and trust in him, and he will do it.",
+      "cpdv": "Delight in the Lord, and he will grant to you the petitions of your heart. Reveal your way to the Lord, and hope in him, and he will accomplish it."
+    },
+    "ccc": [
+      {
+        "paragraph": 2541,
+        "title": "Delight in the Lord",
+        "summary": "When the heart finds its joy in God, our deepest desires are purified and fulfilled.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P8R.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "You have made us for Yourself, O Lord, and our hearts are restless until they rest in You.",
+      "author": "St. Augustine of Hippo",
+      "title": "Confessions"
+    }
+  },
+  {
+    "id": "sirach-30-22-23",
+    "bookId": "sirach",
+    "bookName": "Sirach",
+    "testament": "OT",
+    "deuterocanonical": true,
+    "chapter": 30,
+    "verseStart": 22,
+    "verseEnd": 23,
+    "vulgateChapter": 30,
+    "vulgateVerseStart": 22,
+    "vulgateVerseEnd": 23,
+    "mood": "joy",
+    "mediaId": "vid-golden-rays",
+    "teaser": "St. Francis de Sales · CCC 1832",
+    "citation": {
+      "webce": "Sirach 30:22–23",
+      "drb": "Ecclesiasticus 30:22–23",
+      "cpdv": "Sirach 30:22–23"
+    },
+    "text": {
+      "webce": "Gladness of heart is the life of a man. Cheerfulness of a man lengthens his days. Love your own soul, and comfort your heart. Remove sorrow far from you, for sorrow has destroyed many, and there is no profit in it.",
+      "drb": "Give not up thy soul to sadness, and afflict not thyself in thy own counsel. The joyfulness of the heart, is the life of a man, and a never failing treasure of holiness: and the joy of a man is length of life.",
+      "cpdv": "You should not give your soul to sadness, and you should not afflict yourself by your own counsel. The gladness of the heart is the life of a man, and it is a treasure of sanctity without defect. And the exultation of a man is length of life."
+    },
+    "ccc": [
+      {
+        "paragraph": 1832,
+        "title": "Gladness of Heart",
+        "summary": "A joyful heart is life itself; Christian cheerfulness guards the soul and refreshes everyone around us.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "A sad saint is a sorry saint; serve the Lord with a glad and gentle heart.",
+      "author": "St. Francis de Sales",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "luke-6-31",
+    "bookId": "luke",
+    "bookName": "Luke",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 6,
+    "verseStart": 31,
+    "verseEnd": 31,
+    "vulgateChapter": 6,
+    "vulgateVerseStart": 31,
+    "vulgateVerseEnd": 31,
+    "mood": "kindness",
+    "mediaId": "art-sermon-mount",
+    "teaser": "St. Vincent de Paul · CCC 1789",
+    "citation": {
+      "webce": "Luke 6:31",
+      "drb": "Luke 6:31",
+      "cpdv": "Luke 6:31"
+    },
+    "text": {
+      "webce": "“As you would like people to do to you, do exactly so to them.",
+      "drb": "And as you would that men should do to you, do you also to them in like manner.",
+      "cpdv": "And exactly as you would want people to treat you, treat them also the same."
+    },
+    "ccc": [
+      {
+        "paragraph": 1789,
+        "title": "The Golden Rule",
+        "summary": "Charity always respects our neighbor and their conscience: treat others with the kindness you hope to receive.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P5Z.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Extend mercy and warmth to the neighbor right beside you today.",
+      "author": "St. Vincent de Paul",
+      "title": "Patron of Charity"
+    }
+  },
+  {
+    "id": "psalm-145-8-9",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 145,
+    "verseStart": 8,
+    "verseEnd": 9,
+    "vulgateChapter": 144,
+    "vulgateVerseStart": 8,
+    "vulgateVerseEnd": 9,
+    "mood": "kindness",
+    "mediaId": "vid-flowing-water",
+    "teaser": "St. Faustina Kowalska · CCC 211",
+    "citation": {
+      "webce": "Psalm 145:8–9",
+      "drb": "Psalm 144:8–9 (Ps 145)",
+      "cpdv": "Psalm 144:8–9 (Ps 145)"
+    },
+    "text": {
+      "webce": "The LORD is gracious, merciful, slow to anger, and of great loving kindness. The LORD is good to all. His tender mercies are over all his works.",
+      "drb": "The Lord is gracious and merciful: patient and plenteous in mercy. The Lord is sweet to all: and his tender mercies are over all his works.",
+      "cpdv": "The Lord is compassionate and merciful, patient and full of mercy. The Lord is sweet to all things, and his compassion is upon all his works."
+    },
+    "ccc": [
+      {
+        "paragraph": 211,
+        "title": "The Lord Is Gracious and Compassionate",
+        "summary": "God's compassion extends over all His works—slow to anger and abounding in steadfast tenderness.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P14.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "God's mercy is always greater than our weakness.",
+      "author": "St. Faustina Kowalska",
+      "title": "Apostle of Divine Mercy"
+    }
+  },
+  {
+    "id": "revelation-21-4-5",
+    "bookId": "revelation",
+    "bookName": "Revelation",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 21,
+    "verseStart": 4,
+    "verseEnd": 5,
+    "vulgateChapter": 21,
+    "vulgateVerseStart": 4,
+    "vulgateVerseEnd": 5,
+    "mood": "hope",
+    "mediaId": "art-resurrection",
+    "teaser": "St. Irenaeus · CCC 1044",
+    "citation": {
+      "webce": "Revelation 21:4–5",
+      "drb": "Apocalypse 21:4–5",
+      "cpdv": "Revelation 21:4–5"
+    },
+    "text": {
+      "webce": "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain any more. The first things have passed away.” He who sits on the throne said, “Behold, I am making all things new.” He said, “Write, for these words of God are faithful and true.”",
+      "drb": "And God shall wipe away all tears from their eyes: and death shall be no more. Nor mourning, nor crying, nor sorrow shall be any more, for the former things are passed away. And he that sat on the throne, said: Behold, I make all things new. And he said to me: Write. For these words are most faithful and true.",
+      "cpdv": "And God will wipe away every tear from their eyes. And death shall be no more. And neither mourning, nor crying out, nor grief shall be anymore. For the first things have passed away.” And the One who was sitting upon the throne, said, “Behold, I make all things new.” And he said to me, “Write, for these words are entirely faithful and true.”"
+    },
+    "ccc": [
+      {
+        "paragraph": 1044,
+        "title": "Making All Things New",
+        "summary": "In the new heaven and new earth, God wipes away every tear and renews all creation in joy.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P2Q.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "The glory of God is a human person fully alive in His renewing light.",
+      "author": "St. Irenaeus of Lyons",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "1-john-3-1",
+    "bookId": "1-john",
+    "bookName": "1 John",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 3,
+    "verseStart": 1,
+    "verseEnd": 1,
+    "vulgateChapter": 3,
+    "vulgateVerseStart": 1,
+    "vulgateVerseEnd": 1,
+    "mood": "joy",
+    "mediaId": "art-holy-family",
+    "teaser": "St. Thérèse · CCC 1",
+    "citation": {
+      "webce": "1 John 3:1",
+      "drb": "1 John 3:1",
+      "cpdv": "1 John 3:1"
+    },
+    "text": {
+      "webce": "See how great a love the Father has given to us, that we should be called children of God! For this cause the world doesn’t know us, because it didn’t know him.",
+      "drb": "Behold what manner of charity the Father hath bestowed upon us, that we should be called and should be the sons of God. Therefore the world knoweth not us, because it knew not him.",
+      "cpdv": "See what kind of love the Father has given to us, that we would be called, and would become, the sons of God. Because of this, the world does not know us, for it did not know him."
+    },
+    "ccc": [
+      {
+        "paragraph": 1,
+        "title": "Called Children of God",
+        "summary": "God's boundless love adopts us as His beloved sons and daughters, sharing His own blessed life.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P2.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Walk with quiet joy, remembering whose beloved child you are.",
+      "author": "St. Thérèse of Lisieux",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "psalm-16-11",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 16,
+    "verseStart": 11,
+    "verseEnd": 11,
+    "vulgateChapter": 15,
+    "vulgateVerseStart": 11,
+    "vulgateVerseEnd": 11,
+    "mood": "joy",
+    "mediaId": "vid-golden-rays",
+    "teaser": "St. Thomas Aquinas · CCC 1720",
+    "citation": {
+      "webce": "Psalm 16:11",
+      "drb": "Psalm 15:11 (Ps 16)",
+      "cpdv": "Psalm 15:11 (Ps 16)"
+    },
+    "text": {
+      "webce": "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more.",
+      "drb": "Thou hast made known to me the ways of life, thou shalt fill me with joy with thy countenance: at thy right hand are delights even to the end.",
+      "cpdv": "You have made known to me the ways of life; you will fill me with joy by your countenance. At your right hand are delights, even to the end."
+    },
+    "ccc": [
+      {
+        "paragraph": 1720,
+        "title": "Fullness of Joy in His Presence",
+        "summary": "True beatitude is found in the presence of the living God, where joy is complete and enduring.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P5H.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "The path of life shines bright whenever we walk in God's presence.",
+      "author": "St. Thomas Aquinas",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "zephaniah-3-17",
+    "bookId": "zephaniah",
+    "bookName": "Zephaniah",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 3,
+    "verseStart": 17,
+    "verseEnd": 17,
+    "vulgateChapter": 3,
+    "vulgateVerseStart": 17,
+    "vulgateVerseEnd": 17,
+    "mood": "comfort",
+    "mediaId": "vid-dawn-clouds",
+    "teaser": "St. Francis de Sales · CCC 218",
+    "citation": {
+      "webce": "Zephaniah 3:17",
+      "drb": "Sophonias 3:17",
+      "cpdv": "Zephaniah 3:17"
+    },
+    "text": {
+      "webce": "The LORD, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing.",
+      "drb": "The Lord thy God in the midst of thee is mighty, he will save: he will rejoice over thee with gladness, he will be silent in his love, he will be joyful over thee in praise.",
+      "cpdv": "The Lord your God is the strength in your midst; he will save. He will rejoice over you with gladness. In his love, he will be silent. He will exult over you with praise."
+    },
+    "ccc": [
+      {
+        "paragraph": 218,
+        "title": "He Rejoices Over You with Singing",
+        "summary": "God's love is not distant—He delights in His people and quiets their hearts with tender affection.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P14.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "God delights in you with a tenderness words can scarcely hold.",
+      "author": "St. Francis de Sales",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "tobit-12-8",
+    "bookId": "tobit",
+    "bookName": "Tobit",
+    "testament": "OT",
+    "deuterocanonical": true,
+    "chapter": 12,
+    "verseStart": 8,
+    "verseEnd": 8,
+    "vulgateChapter": 12,
+    "vulgateVerseStart": 8,
+    "vulgateVerseEnd": 8,
+    "mood": "peace",
+    "mediaId": "vid-candlelight",
+    "teaser": "St. John Damascene · CCC 1434",
+    "citation": {
+      "webce": "Tobit 12:8",
+      "drb": "Tobias 12:8",
+      "cpdv": "Tobit 12:8"
+    },
+    "text": {
+      "webce": "Good is prayer with fasting, alms, and righteousness. A little with righteousness is better than much with unrighteousness. It is better to give alms than to lay up gold.",
+      "drb": "Prayer is good with fasting and alms more than to lay up treasures of gold.",
+      "cpdv": "Prayer with fasting is good, and almsgiving is better than hiding away gold in storage."
+    },
+    "ccc": [
+      {
+        "paragraph": 1434,
+        "title": "Prayer, Fasting, and Almsgiving",
+        "summary": "Prayer united with mercy and generous love transforms the heart and builds peace.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P4B.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Prayer is the raising of one's mind and heart to God, confirmed by deeds of mercy.",
+      "author": "St. John Damascene",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "deuteronomy-31-8",
+    "bookId": "deuteronomy",
+    "bookName": "Deuteronomy",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 31,
+    "verseStart": 8,
+    "verseEnd": 8,
+    "vulgateChapter": 31,
+    "vulgateVerseStart": 8,
+    "vulgateVerseEnd": 8,
+    "mood": "courage",
+    "mediaId": "vid-golden-rays",
+    "teaser": "St. Clare · CCC 304",
+    "citation": {
+      "webce": "Deuteronomy 31:8",
+      "drb": "Deuteronomy 31:8",
+      "cpdv": "Deuteronomy 31:8"
+    },
+    "text": {
+      "webce": "The LORD himself is who goes before you. He will be with you. He will not fail you nor forsake you. Don’t be afraid. Don’t be discouraged.”",
+      "drb": "And the Lord who is your leader, he himself will be with thee: he will not leave thee, nor forsake thee: fear not, neither be dismayed.",
+      "cpdv": "And the Lord, who is your commander, will himself be with you. He will neither renounce nor abandon you. Do not be afraid, and do not dread.”"
+    },
+    "ccc": [
+      {
+        "paragraph": 304,
+        "title": "The Lord Goes Before You",
+        "summary": "Before we take a single step into tomorrow, God's providence has already gone ahead to meet us.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P19.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Go forward without fear, for He who created you has always protected you.",
+      "author": "St. Clare of Assisi",
+      "title": "Follower of Christ"
+    }
+  },
+  {
+    "id": "james-1-17",
+    "bookId": "james",
+    "bookName": "James",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 1,
+    "verseStart": 17,
+    "verseEnd": 17,
+    "vulgateChapter": 1,
+    "vulgateVerseStart": 17,
+    "vulgateVerseEnd": 17,
+    "mood": "gratitude",
+    "mediaId": "vid-stained-glass",
+    "teaser": "St. Ignatius · CCC 299",
+    "citation": {
+      "webce": "James 1:17",
+      "drb": "James 1:17",
+      "cpdv": "James 1:17"
+    },
+    "text": {
+      "webce": "Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom can be no variation nor turning shadow.",
+      "drb": "Every best gift and every perfect gift is from above, coming down from the Father of lights, with whom there is no change nor shadow of alteration.",
+      "cpdv": "Every excellent gift and every perfect gift is from above, descending from the Father of lights, with whom there is no change, nor any shadow of alteration."
+    },
+    "ccc": [
+      {
+        "paragraph": 299,
+        "title": "Every Good Gift Comes from Above",
+        "summary": "Every beauty, kindness, and blessing in creation flows from the unchanging goodness of the Father of lights.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P19.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "In every good gift we receive, recognize the loving hand of the Giver.",
+      "author": "St. Ignatius of Loyola",
+      "title": "Contemplation to Attain Love"
+    }
+  },
+  {
+    "id": "psalm-62-1-2",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 62,
+    "verseStart": 1,
+    "verseEnd": 2,
+    "vulgateChapter": 61,
+    "vulgateVerseStart": 2,
+    "vulgateVerseEnd": 3,
+    "mood": "peace",
+    "mediaId": "vid-flowing-water",
+    "teaser": "St. Bruno · CCC 2559",
+    "citation": {
+      "webce": "Psalm 62:1–2",
+      "drb": "Psalm 61:2–3 (Ps 62)",
+      "cpdv": "Psalm 61:2–3 (Ps 62)"
+    },
+    "text": {
+      "webce": "My soul rests in God alone. My salvation is from him. He alone is my rock, my salvation, and my fortress. I will never be greatly shaken.",
+      "drb": "Shall not my soul be subject to God? for from him is my salvation. For he is my God and my saviour: he is my protector, I shall be moved no more.",
+      "cpdv": "Will my soul not be subject to God? For from him is my salvation. Yes, he himself is my God and my salvation. He is my supporter; I will be moved no more."
+    },
+    "ccc": [
+      {
+        "paragraph": 2559,
+        "title": "My Soul Waits in Silence",
+        "summary": "Resting quietly in God anchors the soul like a steady rock when circumstances shift.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P8W.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Keep your heart in peace; silence before God restores scattered thoughts.",
+      "author": "St. Bruno",
+      "title": "Founder of the Carthusians"
+    }
+  },
+  {
+    "id": "romans-12-9-12",
+    "bookId": "romans",
+    "bookName": "Romans",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 12,
+    "verseStart": 9,
+    "verseEnd": 12,
+    "vulgateChapter": 12,
+    "vulgateVerseStart": 9,
+    "vulgateVerseEnd": 12,
+    "mood": "kindness",
+    "mediaId": "art-emmaus",
+    "teaser": "St. Benedict · CCC 1829",
+    "citation": {
+      "webce": "Romans 12:9–12",
+      "drb": "Romans 12:9–12",
+      "cpdv": "Romans 12:9–12"
+    },
+    "text": {
+      "webce": "Let love be without hypocrisy. Abhor that which is evil. Cling to that which is good. In love of the brothers be tenderly affectionate to one another; in honor prefer one another, not lagging in diligence, fervent in spirit, serving the Lord, rejoicing in hope, enduring in troubles, continuing steadfastly in prayer,",
+      "drb": "Let love be without dissimulation. Hating that which is evil, cleaving to that which is good, Loving one another with the charity of brotherhood: with honour preventing one another. In carefulness not slothful. In spirit fervent. Serving the Lord. Rejoicing in hope. Patient in tribulation. Instant in prayer.",
+      "cpdv": "Let love be without falseness: hating evil, clinging to what is good, loving one another with fraternal charity, surpassing one another in honor: in solicitude, not lazy; in spirit, fervent; serving the Lord; in hope, rejoicing; in tribulation, enduring; in prayer, ever-willing;"
+    },
+    "ccc": [
+      {
+        "paragraph": 1829,
+        "title": "Rejoice in Hope, Be Patient, Be Constant",
+        "summary": "Sincere affection, joyful hope, patience in trial, and faithful prayer form the daily rhythm of Christian kindness.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Outdo one another in showing gentle honor and heartfelt kindness.",
+      "author": "St. Benedict of Nursia",
+      "title": "Rule of St. Benedict"
+    }
+  },
+  {
+    "id": "psalm-147-3",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 147,
+    "verseStart": 3,
+    "verseEnd": 3,
+    "vulgateChapter": 146,
+    "vulgateVerseStart": 3,
+    "vulgateVerseEnd": 3,
+    "mood": "comfort",
+    "mediaId": "vid-candlelight",
+    "teaser": "St. Ambrose · CCC 1503",
+    "citation": {
+      "webce": "Psalm 147:3",
+      "drb": "Psalm 146:3 (Ps 147)",
+      "cpdv": "Psalm 146:3 (Ps 147)"
+    },
+    "text": {
+      "webce": "He heals the broken in heart, and binds up their wounds.",
+      "drb": "Who healeth the broken of heart, and bindeth up their bruises.",
+      "cpdv": "He heals the contrite of heart, and he binds up their sorrows."
+    },
+    "ccc": [
+      {
+        "paragraph": 1503,
+        "title": "He Heals the Brokenhearted",
+        "summary": "Christ the Physician draws close to every wounded heart, binding up sorrows with tender compassion.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P4K.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "No sorrow is too deep for the healing gentleness of Christ.",
+      "author": "St. Ambrose of Milan",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "luke-1-46-49",
+    "bookId": "luke",
+    "bookName": "Luke",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 1,
+    "verseStart": 46,
+    "verseEnd": 49,
+    "vulgateChapter": 1,
+    "vulgateVerseStart": 46,
+    "vulgateVerseEnd": 49,
+    "mood": "gratitude",
+    "mediaId": "art-visitation",
+    "teaser": "St. Ambrose · CCC 2619",
+    "citation": {
+      "webce": "Luke 1:46–49",
+      "drb": "Luke 1:46–49",
+      "cpdv": "Luke 1:46–49"
+    },
+    "text": {
+      "webce": "Mary said, “My soul magnifies the Lord. My spirit has rejoiced in God my Savior, for he has looked at the humble state of his servant. For behold, from now on, all generations will call me blessed. For he who is mighty has done great things for me. Holy is his name.",
+      "drb": "And Mary said: My soul doth magnify the Lord. And my spirit hath rejoiced in God my Saviour. Because he hath regarded the humility of his handmaid: for behold from henceforth all generations shall call me blessed. Because he that is mighty hath done great things to me: and holy is his name.",
+      "cpdv": "And Mary said: “My soul magnifies the Lord. And my spirit leaps for joy in God my Savior. For he has looked with favor on the humility of his handmaid. For behold, from this time, all generations shall call me blessed. For he who is great has done great things for me, and holy is his name."
+    },
+    "ccc": [
+      {
+        "paragraph": 2619,
+        "title": "The Magnificat",
+        "summary": "Mary's song of praise is the canticle of every grateful heart recognizing the great things God has done.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P94.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Let Mary's soul be in each of us to magnify the Lord and rejoice in God.",
+      "author": "St. Ambrose of Milan",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "isaiah-54-10",
+    "bookId": "isaiah",
+    "bookName": "Isaiah",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 54,
+    "verseStart": 10,
+    "verseEnd": 10,
+    "vulgateChapter": 54,
+    "vulgateVerseStart": 10,
+    "vulgateVerseEnd": 10,
+    "mood": "comfort",
+    "mediaId": "vid-dawn-clouds",
+    "teaser": "St. Gregory the Great · CCC 220",
+    "citation": {
+      "webce": "Isaiah 54:10",
+      "drb": "Isaias 54:10",
+      "cpdv": "Isaiah 54:10"
+    },
+    "text": {
+      "webce": "For the mountains may depart, and the hills be removed, but my loving kindness will not depart from you, and my covenant of peace will not be removed,” says the LORD who has mercy on you.",
+      "drb": "For the mountains shall be moved, and the hills shall tremble; but my mercy shall not depart from thee, and the covenant of my peace shall not be moved: said the Lord that hath mercy on thee.",
+      "cpdv": "For the mountains will be moved, and the hills will tremble. But my mercy will not depart from you, and the covenant of my peace will not be shaken, said the Lord, who has compassion on you."
+    },
+    "ccc": [
+      {
+        "paragraph": 220,
+        "title": "Unshakable Covenant of Peace",
+        "summary": "Though mountains shift and hills tremble, God's steadfast love and covenant of peace remain forever.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P14.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Even when the ground trembles beneath us, God's mercy stands immovable.",
+      "author": "St. Gregory the Great",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "1-corinthians-16-13-14",
+    "bookId": "1-corinthians",
+    "bookName": "1 Corinthians",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 16,
+    "verseStart": 13,
+    "verseEnd": 14,
+    "vulgateChapter": 16,
+    "vulgateVerseStart": 13,
+    "vulgateVerseEnd": 14,
+    "mood": "courage",
+    "mediaId": "art-cathedral-light",
+    "teaser": "St. Augustine · CCC 1822",
+    "citation": {
+      "webce": "1 Corinthians 16:13–14",
+      "drb": "1 Corinthians 16:13–14",
+      "cpdv": "1 Corinthians 16:13–14"
+    },
+    "text": {
+      "webce": "Watch! Stand firm in the faith! Be courageous! Be strong! Let all that you do be done in love.",
+      "drb": "Watch ye: stand fast in the faith: do manfully and be strengthened. Let all your things be done in charity.",
+      "cpdv": "Be vigilant. Stand with faith. Act manfully and be strengthened. Let all that is yours be immersed in charity."
+    },
+    "ccc": [
+      {
+        "paragraph": 1822,
+        "title": "Let Everything Be Done in Love",
+        "summary": "Stand firm in faith with courage, letting charity be the motive and measure of every action.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Where there is love, there is no toil—or if there is toil, the toil itself is loved.",
+      "author": "St. Augustine of Hippo",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "psalm-136-1",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 136,
+    "verseStart": 1,
+    "verseEnd": 1,
+    "vulgateChapter": 135,
+    "vulgateVerseStart": 1,
+    "vulgateVerseEnd": 1,
+    "mood": "gratitude",
+    "mediaId": "vid-olive-light",
+    "teaser": "St. John Chrysostom · CCC 2637",
+    "citation": {
+      "webce": "Psalm 136:1",
+      "drb": "Psalm 135:1 (Ps 136)",
+      "cpdv": "Psalm 135:1 (Ps 136)"
+    },
+    "text": {
+      "webce": "Give thanks to the LORD, for he is good, for his loving kindness endures forever.",
+      "drb": "Alleluia. Praise the Lord, for he is good: for his mercy endureth for ever.",
+      "cpdv": "Alleluia. Confess to the Lord, for he is good: for his mercy is eternal."
+    },
+    "ccc": [
+      {
+        "paragraph": 2637,
+        "title": "His Mercy Endures Forever",
+        "summary": "Thanksgiving characterizes the prayer of the Church, echoing eternally that the Lord is good.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P9A.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Give thanks always, for God's mercy outlasts every age.",
+      "author": "St. John Chrysostom",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "proverbs-17-22",
+    "bookId": "proverbs",
+    "bookName": "Proverbs",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 17,
+    "verseStart": 22,
+    "verseEnd": 22,
+    "vulgateChapter": 17,
+    "vulgateVerseStart": 22,
+    "vulgateVerseEnd": 22,
+    "mood": "joy",
+    "mediaId": "vid-golden-rays",
+    "teaser": "St. Philip Neri · CCC 1832",
+    "citation": {
+      "webce": "Proverbs 17:22",
+      "drb": "Proverbs 17:22",
+      "cpdv": "Proverbs 17:22"
+    },
+    "text": {
+      "webce": "A cheerful heart makes good medicine, but a crushed spirit dries up the bones.",
+      "drb": "A joyful mind maketh age flourishing: a sorrowful spirit drieth up the bones.",
+      "cpdv": "A joyful soul makes a lifetime flourish. A gloomy spirit dries out the bones."
+    },
+    "ccc": [
+      {
+        "paragraph": 1832,
+        "title": "A Cheerful Heart Is Good Medicine",
+        "summary": "Christian joy heals the spirit and radiates quiet warmth to everyone we encounter.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P66.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "Cheerfulness is the companion of a grateful and humble soul.",
+      "author": "St. Philip Neri",
+      "title": "Apostle of Joy"
+    }
+  },
+  {
+    "id": "john-1-4-5",
+    "bookId": "john",
+    "bookName": "John",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 1,
+    "verseStart": 4,
+    "verseEnd": 5,
+    "vulgateChapter": 1,
+    "vulgateVerseStart": 4,
+    "vulgateVerseEnd": 5,
+    "mood": "hope",
+    "mediaId": "art-nativity",
+    "teaser": "St. Francis · CCC 456",
+    "citation": {
+      "webce": "John 1:4–5",
+      "drb": "John 1:4–5",
+      "cpdv": "John 1:4–5"
+    },
+    "text": {
+      "webce": "In him was life, and the life was the light of men. The light shines in the darkness, and the darkness hasn’t overcome it.",
+      "drb": "In him was life: and the life was the light of men. And the light shineth in darkness: and the darkness did not comprehend it.",
+      "cpdv": "Life was in Him, and Life was the light of men. And the light shines in the darkness, and the darkness did not comprehend it."
+    },
+    "ccc": [
+      {
+        "paragraph": 456,
+        "title": "The Light Shines in the Darkness",
+        "summary": "The Word became flesh to bring divine life and unquenchable light into every corner of the world.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P1J.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "All the darkness in the world cannot extinguish the light of a single candle.",
+      "author": "St. Francis of Assisi",
+      "title": "Witness of Light"
+    }
+  },
+  {
+    "id": "psalm-19-1",
+    "bookId": "psalms",
+    "bookName": "Psalms",
+    "testament": "OT",
+    "deuterocanonical": false,
+    "chapter": 19,
+    "verseStart": 1,
+    "verseEnd": 1,
+    "vulgateChapter": 18,
+    "vulgateVerseStart": 2,
+    "vulgateVerseEnd": 2,
+    "mood": "gratitude",
+    "mediaId": "vid-dawn-clouds",
+    "teaser": "St. Bonaventure · CCC 293",
+    "citation": {
+      "webce": "Psalm 19:1",
+      "drb": "Psalm 18:2 (Ps 19)",
+      "cpdv": "Psalm 18:2 (Ps 19)"
+    },
+    "text": {
+      "webce": "The heavens declare the glory of God. The expanse shows his handiwork.",
+      "drb": "The heavens shew forth the glory of God, and the firmament declareth the work of his hands.",
+      "cpdv": "The heavens describe the glory of God, and the firmament announces the work of his hands."
+    },
+    "ccc": [
+      {
+        "paragraph": 293,
+        "title": "The Heavens Declare God's Glory",
+        "summary": "Creation itself sings of the beauty, wisdom, and generosity of its Creator.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P19.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "The beauty of earth and sky is God's silent invitation to wonder and gratitude.",
+      "author": "St. Bonaventure",
+      "title": "Doctor of the Church"
+    }
+  },
+  {
+    "id": "matthew-6-26-27",
+    "bookId": "matthew",
+    "bookName": "Matthew",
+    "testament": "NT",
+    "deuterocanonical": false,
+    "chapter": 6,
+    "verseStart": 26,
+    "verseEnd": 27,
+    "vulgateChapter": 6,
+    "vulgateVerseStart": 26,
+    "vulgateVerseEnd": 27,
+    "mood": "peace",
+    "mediaId": "art-sermon-mount",
+    "teaser": "St. Francis · CCC 305",
+    "citation": {
+      "webce": "Matthew 6:26–27",
+      "drb": "Matthew 6:26–27",
+      "cpdv": "Matthew 6:26–27"
+    },
+    "text": {
+      "webce": "See the birds of the sky, that they don’t sow, neither do they reap, nor gather into barns. Your heavenly Father feeds them. Aren’t you of much more value than they? “Which of you by being anxious, can add one moment to his lifespan?",
+      "drb": "Behold the birds of the air, for they neither sow, nor do they reap, nor gather into barns: and your heavenly Father feedeth them. Are not you of much more value than they? And which of you by taking thought, can add to his stature one cubit?",
+      "cpdv": "Consider the birds of the air, how they neither sow, nor reap, nor gather into barns, and yet your heavenly Father feeds them. Are you not of much greater value than they are? And which of you, by thinking, is able to add one cubit to his stature?"
+    },
+    "ccc": [
+      {
+        "paragraph": 305,
+        "title": "Look at the Birds of the Sky",
+        "summary": "Our Heavenly Father feeds the birds and knows how deeply precious you are—trust replaces worry.",
+        "vaticanUrl": "https://www.vatican.va/archive/ENG0015/__P19.HTM"
+      }
+    ],
+    "saintQuote": {
+      "quote": "If God cares so tenderly for the birds of the air, how much more does He hold your life in peace.",
+      "author": "St. Francis of Assisi",
+      "title": "Sermon to the Birds"
+    }
+  }
+]

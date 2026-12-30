@@ -1,0 +1,1024 @@
+[
+  {
+    "id": "genesis",
+    "name": "Genesis",
+    "drbName": "Genesis",
+    "abbrev": "Gen",
+    "testament": "OT",
+    "category": "Pentateuch",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 50,
+      "drb": 50,
+      "cpdv": 50
+    }
+  },
+  {
+    "id": "exodus",
+    "name": "Exodus",
+    "drbName": "Exodus",
+    "abbrev": "Exod",
+    "testament": "OT",
+    "category": "Pentateuch",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 40,
+      "drb": 40,
+      "cpdv": 40
+    }
+  },
+  {
+    "id": "leviticus",
+    "name": "Leviticus",
+    "drbName": "Leviticus",
+    "abbrev": "Lev",
+    "testament": "OT",
+    "category": "Pentateuch",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 27,
+      "drb": 27,
+      "cpdv": 27
+    }
+  },
+  {
+    "id": "numbers",
+    "name": "Numbers",
+    "drbName": "Numbers",
+    "abbrev": "Num",
+    "testament": "OT",
+    "category": "Pentateuch",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 36,
+      "drb": 36,
+      "cpdv": 36
+    }
+  },
+  {
+    "id": "deuteronomy",
+    "name": "Deuteronomy",
+    "drbName": "Deuteronomy",
+    "abbrev": "Deut",
+    "testament": "OT",
+    "category": "Pentateuch",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 34,
+      "drb": 34,
+      "cpdv": 34
+    }
+  },
+  {
+    "id": "joshua",
+    "name": "Joshua",
+    "drbName": "Josue",
+    "abbrev": "Josh",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 24,
+      "drb": 24,
+      "cpdv": 24
+    }
+  },
+  {
+    "id": "judges",
+    "name": "Judges",
+    "drbName": "Judges",
+    "abbrev": "Judg",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 21,
+      "drb": 21,
+      "cpdv": 21
+    }
+  },
+  {
+    "id": "ruth",
+    "name": "Ruth",
+    "drbName": "Ruth",
+    "abbrev": "Ruth",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 4,
+      "drb": 4,
+      "cpdv": 4
+    }
+  },
+  {
+    "id": "1-samuel",
+    "name": "1 Samuel",
+    "drbName": "1 Kings",
+    "abbrev": "1 Sam",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 31,
+      "drb": 31,
+      "cpdv": 31
+    }
+  },
+  {
+    "id": "2-samuel",
+    "name": "2 Samuel",
+    "drbName": "2 Kings",
+    "abbrev": "2 Sam",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 24,
+      "drb": 24,
+      "cpdv": 24
+    }
+  },
+  {
+    "id": "1-kings",
+    "name": "1 Kings",
+    "drbName": "3 Kings",
+    "abbrev": "1 Kgs",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 22,
+      "drb": 22,
+      "cpdv": 22
+    }
+  },
+  {
+    "id": "2-kings",
+    "name": "2 Kings",
+    "drbName": "4 Kings",
+    "abbrev": "2 Kgs",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 25,
+      "drb": 25,
+      "cpdv": 25
+    }
+  },
+  {
+    "id": "1-chronicles",
+    "name": "1 Chronicles",
+    "drbName": "1 Paralipomenon",
+    "abbrev": "1 Chr",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 29,
+      "drb": 29,
+      "cpdv": 29
+    }
+  },
+  {
+    "id": "2-chronicles",
+    "name": "2 Chronicles",
+    "drbName": "2 Paralipomenon",
+    "abbrev": "2 Chr",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 36,
+      "drb": 36,
+      "cpdv": 36
+    }
+  },
+  {
+    "id": "ezra",
+    "name": "Ezra",
+    "drbName": "1 Esdras",
+    "abbrev": "Ezra",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 10,
+      "drb": 10,
+      "cpdv": 10
+    }
+  },
+  {
+    "id": "nehemiah",
+    "name": "Nehemiah",
+    "drbName": "2 Esdras",
+    "abbrev": "Neh",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 13,
+      "drb": 13,
+      "cpdv": 13
+    }
+  },
+  {
+    "id": "tobit",
+    "name": "Tobit",
+    "drbName": "Tobias",
+    "abbrev": "Tob",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": true,
+    "chapters": {
+      "webce": 14,
+      "drb": 14,
+      "cpdv": 14
+    }
+  },
+  {
+    "id": "judith",
+    "name": "Judith",
+    "drbName": "Judith",
+    "abbrev": "Jdt",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": true,
+    "chapters": {
+      "webce": 16,
+      "drb": 16,
+      "cpdv": 16
+    }
+  },
+  {
+    "id": "esther",
+    "name": "Esther",
+    "drbName": "Esther",
+    "abbrev": "Esth",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 10,
+      "drb": 16,
+      "cpdv": 16
+    }
+  },
+  {
+    "id": "1-maccabees",
+    "name": "1 Maccabees",
+    "drbName": "1 Machabees",
+    "abbrev": "1 Macc",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": true,
+    "chapters": {
+      "webce": 16,
+      "drb": 16,
+      "cpdv": 16
+    }
+  },
+  {
+    "id": "2-maccabees",
+    "name": "2 Maccabees",
+    "drbName": "2 Machabees",
+    "abbrev": "2 Macc",
+    "testament": "OT",
+    "category": "Historical",
+    "deuterocanonical": true,
+    "chapters": {
+      "webce": 15,
+      "drb": 15,
+      "cpdv": 15
+    }
+  },
+  {
+    "id": "job",
+    "name": "Job",
+    "drbName": "Job",
+    "abbrev": "Job",
+    "testament": "OT",
+    "category": "Wisdom",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 42,
+      "drb": 42,
+      "cpdv": 42
+    }
+  },
+  {
+    "id": "psalms",
+    "name": "Psalms",
+    "drbName": "Psalms",
+    "abbrev": "Ps",
+    "testament": "OT",
+    "category": "Wisdom",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 150,
+      "drb": 150,
+      "cpdv": 150
+    }
+  },
+  {
+    "id": "proverbs",
+    "name": "Proverbs",
+    "drbName": "Proverbs",
+    "abbrev": "Prov",
+    "testament": "OT",
+    "category": "Wisdom",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 31,
+      "drb": 31,
+      "cpdv": 31
+    }
+  },
+  {
+    "id": "ecclesiastes",
+    "name": "Ecclesiastes",
+    "drbName": "Ecclesiastes",
+    "abbrev": "Eccl",
+    "testament": "OT",
+    "category": "Wisdom",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 12,
+      "drb": 12,
+      "cpdv": 12
+    }
+  },
+  {
+    "id": "song-of-songs",
+    "name": "Song of Songs",
+    "drbName": "Canticle of Canticles",
+    "abbrev": "Song",
+    "testament": "OT",
+    "category": "Wisdom",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 8,
+      "drb": 8,
+      "cpdv": 8
+    }
+  },
+  {
+    "id": "wisdom",
+    "name": "Wisdom",
+    "drbName": "Wisdom",
+    "abbrev": "Wis",
+    "testament": "OT",
+    "category": "Wisdom",
+    "deuterocanonical": true,
+    "chapters": {
+      "webce": 19,
+      "drb": 19,
+      "cpdv": 19
+    }
+  },
+  {
+    "id": "sirach",
+    "name": "Sirach",
+    "drbName": "Ecclesiasticus",
+    "abbrev": "Sir",
+    "testament": "OT",
+    "category": "Wisdom",
+    "deuterocanonical": true,
+    "chapters": {
+      "webce": 51,
+      "drb": 51,
+      "cpdv": 51
+    }
+  },
+  {
+    "id": "isaiah",
+    "name": "Isaiah",
+    "drbName": "Isaias",
+    "abbrev": "Isa",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 66,
+      "drb": 66,
+      "cpdv": 66
+    }
+  },
+  {
+    "id": "jeremiah",
+    "name": "Jeremiah",
+    "drbName": "Jeremias",
+    "abbrev": "Jer",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 52,
+      "drb": 52,
+      "cpdv": 52
+    }
+  },
+  {
+    "id": "lamentations",
+    "name": "Lamentations",
+    "drbName": "Lamentations",
+    "abbrev": "Lam",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 5,
+      "drb": 5,
+      "cpdv": 5
+    }
+  },
+  {
+    "id": "baruch",
+    "name": "Baruch",
+    "drbName": "Baruch",
+    "abbrev": "Bar",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": true,
+    "chapters": {
+      "webce": 6,
+      "drb": 6,
+      "cpdv": 6
+    }
+  },
+  {
+    "id": "ezekiel",
+    "name": "Ezekiel",
+    "drbName": "Ezechiel",
+    "abbrev": "Ezek",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 48,
+      "drb": 48,
+      "cpdv": 48
+    }
+  },
+  {
+    "id": "daniel",
+    "name": "Daniel",
+    "drbName": "Daniel",
+    "abbrev": "Dan",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 14,
+      "drb": 14,
+      "cpdv": 14
+    }
+  },
+  {
+    "id": "hosea",
+    "name": "Hosea",
+    "drbName": "Osee",
+    "abbrev": "Hos",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 14,
+      "drb": 14,
+      "cpdv": 14
+    }
+  },
+  {
+    "id": "joel",
+    "name": "Joel",
+    "drbName": "Joel",
+    "abbrev": "Joel",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 3,
+      "drb": 3,
+      "cpdv": 3
+    }
+  },
+  {
+    "id": "amos",
+    "name": "Amos",
+    "drbName": "Amos",
+    "abbrev": "Amos",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 9,
+      "drb": 9,
+      "cpdv": 9
+    }
+  },
+  {
+    "id": "obadiah",
+    "name": "Obadiah",
+    "drbName": "Abdias",
+    "abbrev": "Obad",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 1,
+      "drb": 1,
+      "cpdv": 1
+    }
+  },
+  {
+    "id": "jonah",
+    "name": "Jonah",
+    "drbName": "Jonas",
+    "abbrev": "Jonah",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 4,
+      "drb": 4,
+      "cpdv": 4
+    }
+  },
+  {
+    "id": "micah",
+    "name": "Micah",
+    "drbName": "Micheas",
+    "abbrev": "Mic",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 7,
+      "drb": 7,
+      "cpdv": 7
+    }
+  },
+  {
+    "id": "nahum",
+    "name": "Nahum",
+    "drbName": "Nahum",
+    "abbrev": "Nah",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 3,
+      "drb": 3,
+      "cpdv": 3
+    }
+  },
+  {
+    "id": "habakkuk",
+    "name": "Habakkuk",
+    "drbName": "Habacuc",
+    "abbrev": "Hab",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 3,
+      "drb": 3,
+      "cpdv": 3
+    }
+  },
+  {
+    "id": "zephaniah",
+    "name": "Zephaniah",
+    "drbName": "Sophonias",
+    "abbrev": "Zeph",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 3,
+      "drb": 3,
+      "cpdv": 3
+    }
+  },
+  {
+    "id": "haggai",
+    "name": "Haggai",
+    "drbName": "Aggeus",
+    "abbrev": "Hag",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 2,
+      "drb": 2,
+      "cpdv": 2
+    }
+  },
+  {
+    "id": "zechariah",
+    "name": "Zechariah",
+    "drbName": "Zacharias",
+    "abbrev": "Zech",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 14,
+      "drb": 14,
+      "cpdv": 14
+    }
+  },
+  {
+    "id": "malachi",
+    "name": "Malachi",
+    "drbName": "Malachias",
+    "abbrev": "Mal",
+    "testament": "OT",
+    "category": "Prophets",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 4,
+      "drb": 4,
+      "cpdv": 4
+    }
+  },
+  {
+    "id": "matthew",
+    "name": "Matthew",
+    "drbName": "Matthew",
+    "abbrev": "Matt",
+    "testament": "NT",
+    "category": "Gospels",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 28,
+      "drb": 28,
+      "cpdv": 28
+    }
+  },
+  {
+    "id": "mark",
+    "name": "Mark",
+    "drbName": "Mark",
+    "abbrev": "Mark",
+    "testament": "NT",
+    "category": "Gospels",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 16,
+      "drb": 16,
+      "cpdv": 16
+    }
+  },
+  {
+    "id": "luke",
+    "name": "Luke",
+    "drbName": "Luke",
+    "abbrev": "Luke",
+    "testament": "NT",
+    "category": "Gospels",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 24,
+      "drb": 24,
+      "cpdv": 24
+    }
+  },
+  {
+    "id": "john",
+    "name": "John",
+    "drbName": "John",
+    "abbrev": "John",
+    "testament": "NT",
+    "category": "Gospels",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 21,
+      "drb": 21,
+      "cpdv": 21
+    }
+  },
+  {
+    "id": "acts",
+    "name": "Acts",
+    "drbName": "Acts",
+    "abbrev": "Acts",
+    "testament": "NT",
+    "category": "Acts",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 28,
+      "drb": 28,
+      "cpdv": 28
+    }
+  },
+  {
+    "id": "romans",
+    "name": "Romans",
+    "drbName": "Romans",
+    "abbrev": "Rom",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 16,
+      "drb": 16,
+      "cpdv": 16
+    }
+  },
+  {
+    "id": "1-corinthians",
+    "name": "1 Corinthians",
+    "drbName": "1 Corinthians",
+    "abbrev": "1 Cor",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 16,
+      "drb": 16,
+      "cpdv": 16
+    }
+  },
+  {
+    "id": "2-corinthians",
+    "name": "2 Corinthians",
+    "drbName": "2 Corinthians",
+    "abbrev": "2 Cor",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 13,
+      "drb": 13,
+      "cpdv": 13
+    }
+  },
+  {
+    "id": "galatians",
+    "name": "Galatians",
+    "drbName": "Galatians",
+    "abbrev": "Gal",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 6,
+      "drb": 6,
+      "cpdv": 6
+    }
+  },
+  {
+    "id": "ephesians",
+    "name": "Ephesians",
+    "drbName": "Ephesians",
+    "abbrev": "Eph",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 6,
+      "drb": 6,
+      "cpdv": 6
+    }
+  },
+  {
+    "id": "philippians",
+    "name": "Philippians",
+    "drbName": "Philippians",
+    "abbrev": "Phil",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 4,
+      "drb": 4,
+      "cpdv": 4
+    }
+  },
+  {
+    "id": "colossians",
+    "name": "Colossians",
+    "drbName": "Colossians",
+    "abbrev": "Col",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 4,
+      "drb": 4,
+      "cpdv": 4
+    }
+  },
+  {
+    "id": "1-thessalonians",
+    "name": "1 Thessalonians",
+    "drbName": "1 Thessalonians",
+    "abbrev": "1 Thess",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 5,
+      "drb": 5,
+      "cpdv": 5
+    }
+  },
+  {
+    "id": "2-thessalonians",
+    "name": "2 Thessalonians",
+    "drbName": "2 Thessalonians",
+    "abbrev": "2 Thess",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 3,
+      "drb": 3,
+      "cpdv": 3
+    }
+  },
+  {
+    "id": "1-timothy",
+    "name": "1 Timothy",
+    "drbName": "1 Timothy",
+    "abbrev": "1 Tim",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 6,
+      "drb": 6,
+      "cpdv": 6
+    }
+  },
+  {
+    "id": "2-timothy",
+    "name": "2 Timothy",
+    "drbName": "2 Timothy",
+    "abbrev": "2 Tim",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 4,
+      "drb": 4,
+      "cpdv": 4
+    }
+  },
+  {
+    "id": "titus",
+    "name": "Titus",
+    "drbName": "Titus",
+    "abbrev": "Titus",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 3,
+      "drb": 3,
+      "cpdv": 3
+    }
+  },
+  {
+    "id": "philemon",
+    "name": "Philemon",
+    "drbName": "Philemon",
+    "abbrev": "Phlm",
+    "testament": "NT",
+    "category": "Pauline Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 1,
+      "drb": 1,
+      "cpdv": 1
+    }
+  },
+  {
+    "id": "hebrews",
+    "name": "Hebrews",
+    "drbName": "Hebrews",
+    "abbrev": "Heb",
+    "testament": "NT",
+    "category": "Catholic Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 13,
+      "drb": 13,
+      "cpdv": 13
+    }
+  },
+  {
+    "id": "james",
+    "name": "James",
+    "drbName": "James",
+    "abbrev": "Jas",
+    "testament": "NT",
+    "category": "Catholic Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 5,
+      "drb": 5,
+      "cpdv": 5
+    }
+  },
+  {
+    "id": "1-peter",
+    "name": "1 Peter",
+    "drbName": "1 Peter",
+    "abbrev": "1 Pet",
+    "testament": "NT",
+    "category": "Catholic Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 5,
+      "drb": 5,
+      "cpdv": 5
+    }
+  },
+  {
+    "id": "2-peter",
+    "name": "2 Peter",
+    "drbName": "2 Peter",
+    "abbrev": "2 Pet",
+    "testament": "NT",
+    "category": "Catholic Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 3,
+      "drb": 3,
+      "cpdv": 3
+    }
+  },
+  {
+    "id": "1-john",
+    "name": "1 John",
+    "drbName": "1 John",
+    "abbrev": "1 John",
+    "testament": "NT",
+    "category": "Catholic Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 5,
+      "drb": 5,
+      "cpdv": 5
+    }
+  },
+  {
+    "id": "2-john",
+    "name": "2 John",
+    "drbName": "2 John",
+    "abbrev": "2 John",
+    "testament": "NT",
+    "category": "Catholic Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 1,
+      "drb": 1,
+      "cpdv": 1
+    }
+  },
+  {
+    "id": "3-john",
+    "name": "3 John",
+    "drbName": "3 John",
+    "abbrev": "3 John",
+    "testament": "NT",
+    "category": "Catholic Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 1,
+      "drb": 1,
+      "cpdv": 1
+    }
+  },
+  {
+    "id": "jude",
+    "name": "Jude",
+    "drbName": "Jude",
+    "abbrev": "Jude",
+    "testament": "NT",
+    "category": "Catholic Epistles",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 1,
+      "drb": 1,
+      "cpdv": 1
+    }
+  },
+  {
+    "id": "revelation",
+    "name": "Revelation",
+    "drbName": "Apocalypse",
+    "abbrev": "Rev",
+    "testament": "NT",
+    "category": "Revelation",
+    "deuterocanonical": false,
+    "chapters": {
+      "webce": 22,
+      "drb": 22,
+      "cpdv": 22
+    }
+  }
+]

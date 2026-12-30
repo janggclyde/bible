@@ -1,0 +1,310 @@
+@import "tailwindcss";
+
+:root {
+  --verbum-bg: #0e0c0a;
+  --verbum-surface: #171411;
+  --verbum-surface-elevated: #211d18;
+  --verbum-ink: #f8f3e8;
+  --verbum-ink-muted: #c2b7a5;
+  --verbum-gold: #dfbe78;
+  --verbum-gold-deep: #a58035;
+  --verbum-crimson: #9a3434;
+  --verbum-border: rgba(235, 212, 166, 0.16);
+  --scrollbar-thumb: rgba(223, 190, 120, 0.42);
+  --scrollbar-track: transparent;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-serif: var(--font-serif), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+}
+
+/* ============================================================
+   Card Surface Themes (Classical Art / Dark Contemplative / Warm Parchment)
+   ============================================================ */
+[data-verbum-theme="classical"] {
+  color-scheme: dark;
+  --card-bg: #110e0b;
+  --card-ink: #fcf8ef;
+  --card-ink-soft: rgba(252, 248, 239, 0.82);
+  --card-accent: #ebd093;
+  --card-pill-bg: rgba(18, 14, 11, 0.56);
+  --card-pill-border: rgba(235, 208, 147, 0.34);
+  --card-rail-bg: rgba(16, 13, 10, 0.48);
+}
+
+[data-verbum-theme="dark"] {
+  color-scheme: dark;
+  --card-bg: #0d0c0b;
+  --card-ink: #f3ede0;
+  --card-ink-soft: rgba(243, 237, 224, 0.72);
+  --card-accent: #d8b56b;
+  --card-pill-bg: rgba(255, 246, 225, 0.08);
+  --card-pill-border: rgba(216, 181, 107, 0.28);
+  --card-rail-bg: rgba(255, 246, 225, 0.07);
+}
+
+[data-verbum-theme="parchment"] {
+  color-scheme: light;
+  --card-bg: #f4ecdc;
+  --card-ink: #241b13;
+  --card-ink-soft: rgba(48, 36, 25, 0.78);
+  --card-accent: #8b2e2e;
+  --card-pill-bg: rgba(255, 251, 242, 0.78);
+  --card-pill-border: rgba(139, 46, 46, 0.26);
+  --card-rail-bg: rgba(36, 27, 19, 0.08);
+}
+
+/* ============================================================
+   Vertical Scroll-Snap Reels Track (Modern Web Guidance)
+   ============================================================ */
+.reels-track {
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  overscroll-behavior-y: contain;
+  touch-action: manipulation;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.reels-track::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .reels-track {
+    scroll-behavior: smooth;
+  }
+}
+
+.reel-slide {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+/* Subtle custom scrollbars for reading drawers and Bible chapters */
+.verbum-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  overscroll-behavior-y: contain;
+}
+
+@supports not (scrollbar-color: auto) {
+  .verbum-scroll {
+    scrollbar-width: auto;
+  }
+  .verbum-scroll::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .verbum-scroll::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 999px;
+  }
+  .verbum-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ============================================================
+   Native Modal <dialog> Containment & Top-Layer Transitions
+   ============================================================ */
+dialog.verbum-dialog {
+  margin: 0;
+  padding: 0;
+  border: none;
+  max-width: none;
+  max-height: none;
+  background: transparent;
+  color: var(--verbum-ink);
+  overflow: visible;
+}
+
+dialog.verbum-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.verbum-dialog::backdrop {
+  background: rgba(7, 6, 5, 0.72);
+  backdrop-filter: blur(6px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.verbum-dialog {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      display 0.28s allow-discrete,
+      overlay 0.28s allow-discrete;
+  }
+
+  dialog.verbum-dialog[open] {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @starting-style {
+    dialog.verbum-dialog[open] {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+  }
+}
+
+/* ============================================================
+   Layered Cinematic Motion (Compositor-Only + Reduced Motion Safe)
+   ============================================================ */
+@keyframes kenburns-zoom-in-up {
+  0% {
+    transform: scale(1.03) translate3d(0, 1.5%, 0);
+  }
+  50% {
+    transform: scale(1.13) translate3d(0, -1.8%, 0);
+  }
+  100% {
+    transform: scale(1.03) translate3d(0, 1.5%, 0);
+  }
+}
+
+@keyframes kenburns-zoom-in-left {
+  0% {
+    transform: scale(1.05) translate3d(1.5%, 0.8%, 0);
+  }
+  50% {
+    transform: scale(1.14) translate3d(-1.8%, -1.2%, 0);
+  }
+  100% {
+    transform: scale(1.05) translate3d(1.5%, 0.8%, 0);
+  }
+}
+
+@keyframes kenburns-pan-right {
+  0% {
+    transform: scale(1.08) translate3d(-2%, 0.5%, 0);
+  }
+  50% {
+    transform: scale(1.12) translate3d(2%, -1%, 0);
+  }
+  100% {
+    transform: scale(1.08) translate3d(-2%, 0.5%, 0);
+  }
+}
+
+@keyframes kenburns-float-slow {
+  0% {
+    transform: scale(1.04) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.11) translate3d(0.8%, -1.4%, 0);
+  }
+  100% {
+    transform: scale(1.04) translate3d(0, 0, 0);
+  }
+}
+
+@keyframes light-breathe {
+  0%,
+  100% {
+    opacity: 0.34;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    opacity: 0.58;
+    transform: scale(1.06) translate3d(1.5%, -1.5%, 0);
+  }
+}
+
+@keyframes verse-reveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes amen-burst {
+  0% {
+    opacity: 0;
+    transform: scale(0.55);
+  }
+  28% {
+    opacity: 1;
+    transform: scale(1.14);
+  }
+  65% {
+    opacity: 0.96;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.24) translateY(-16px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animate-kb-zoom-in-up {
+    animation: kenburns-zoom-in-up 24s ease-in-out infinite;
+    will-change: transform;
+  }
+  .animate-kb-zoom-in-left {
+    animation: kenburns-zoom-in-left 26s ease-in-out infinite;
+    will-change: transform;
+  }
+  .animate-kb-pan-right {
+    animation: kenburns-pan-right 28s ease-in-out infinite;
+    will-change: transform;
+  }
+  .animate-kb-float-slow {
+    animation: kenburns-float-slow 22s ease-in-out infinite;
+    will-change: transform;
+  }
+  .animate-light-breathe {
+    animation: light-breathe 9s ease-in-out infinite;
+    will-change: transform, opacity;
+  }
+  .animate-verse-reveal {
+    animation: verse-reveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+.animate-amen-burst {
+  animation: amen-burst 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Pause ALL continuous motion cleanly on press-and-hold Clean View or Pause toggle */
+[data-motion-paused="true"] .animate-kb-zoom-in-up,
+[data-motion-paused="true"] .animate-kb-zoom-in-left,
+[data-motion-paused="true"] .animate-kb-pan-right,
+[data-motion-paused="true"] .animate-kb-float-slow,
+[data-motion-paused="true"] .animate-light-breathe {
+  animation-play-state: paused !important;
+}
+
+/* Subtle paper & vellum tactile surface grain */
+.parchment-grain {
+  background-image:
+    radial-gradient(rgba(139, 102, 54, 0.08) 1px, transparent 0),
+    radial-gradient(rgba(96, 66, 34, 0.05) 1px, transparent 0);
+  background-size: 26px 26px;
+  background-position: 0 0, 13px 13px;
+}
+
+.dark-grain {
+  background-image: radial-gradient(rgba(235, 208, 147, 0.05) 1px, transparent 0);
+  background-size: 28px 28px;
+}
