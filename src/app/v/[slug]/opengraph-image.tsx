@@ -1,5 +1,6 @@
 import { ImageResponse } from 'next/og';
-import { REELS_BY_ID, CURATED_REELS } from '@/lib/reels';
+import { CURATED_REELS } from '@/lib/reels';
+import { getServerReelById } from '@/lib/reels-server';
 
 export const size = {
   width: 1200,
@@ -14,7 +15,7 @@ interface OgProps {
 
 export default async function OpenGraphImage({ params }: OgProps) {
   const { slug } = await params;
-  const reel = REELS_BY_ID[decodeURIComponent(slug)] ?? CURATED_REELS[0];
+  const reel = getServerReelById(decodeURIComponent(slug)) ?? CURATED_REELS[0];
   const text = reel.text.webce;
   const displayQuote = text.length > 220 ? `${text.slice(0, 217)}…` : text;
 

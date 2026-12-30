@@ -7,6 +7,7 @@ interface AmbientMotionLayerProps {
   asset: MediaAsset;
   theme: ThemeId;
   active: boolean;
+  nearActive?: boolean;
   paused: boolean;
 }
 
@@ -31,6 +32,7 @@ export function AmbientMotionLayer({
   asset,
   theme,
   active,
+  nearActive = false,
   paused,
 }: AmbientMotionLayerProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -215,7 +217,7 @@ export function AmbientMotionLayer({
           muted
           loop
           playsInline
-          preload={active ? 'auto' : 'metadata'}
+          preload={active ? 'auto' : nearActive ? 'metadata' : 'none'}
           className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-500 ${mediaOpacity}`}
         />
       ) : (
@@ -223,6 +225,7 @@ export function AmbientMotionLayer({
           src={asset.src}
           alt=""
           loading={active ? 'eager' : 'lazy'}
+          fetchPriority={active ? 'high' : 'low'}
           decoding="async"
           className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-500 ${DRIFT_CLASS[asset.driftPreset]} ${mediaOpacity}`}
         />

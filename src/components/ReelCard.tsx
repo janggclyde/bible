@@ -21,6 +21,8 @@ interface ReelCardProps {
   index: number;
   total: number;
   active: boolean;
+  nearActive?: boolean;
+  slideStyle?: React.CSSProperties;
   theme: ThemeId;
   translation: TranslationId;
   isLiked: boolean;
@@ -52,6 +54,8 @@ export function ReelCard({
   index,
   total,
   active,
+  nearActive = false,
+  slideStyle,
   theme,
   translation,
   isLiked,
@@ -157,6 +161,7 @@ export function ReelCard({
       style={{
         backgroundColor: 'var(--card-bg)',
         color: 'var(--card-ink)',
+        ...slideStyle,
       }}
       onPointerDown={handleSurfacePointerDown}
       onPointerUp={handleSurfacePointerUp}
@@ -167,6 +172,7 @@ export function ReelCard({
         asset={asset}
         theme={theme}
         active={active}
+        nearActive={nearActive}
         paused={effectivePaused}
       />
 

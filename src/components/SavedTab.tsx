@@ -20,7 +20,7 @@ import type {
   TranslationId,
   UserPreferences,
 } from '@/types/verbum';
-import { REELS_BY_ID } from '@/lib/reels';
+import { getReelById } from '@/lib/reels';
 import { TRANSLATION_LABELS } from '@/lib/canon';
 import { CALENDAR_REGION_LABELS } from '@/lib/liturgy';
 
@@ -28,6 +28,7 @@ interface SavedTabProps {
   prefs: UserPreferences;
   likedIds: string[];
   collections: SavedCollection[];
+  catalogSize?: number;
   onUpdatePrefs: (patch: Partial<UserPreferences>) => void;
   onCreateCollection: (name: string) => void;
   onDeleteCollection: (id: string) => void;
@@ -68,6 +69,7 @@ export function SavedTab({
   prefs,
   likedIds,
   collections,
+  catalogSize,
   onUpdatePrefs,
   onCreateCollection,
   onDeleteCollection,
@@ -85,8 +87,9 @@ export function SavedTab({
     collections.find((c) => c.id === activeCollectionId) ?? collections[0];
 
   const renderReelList = (ids: string[], emptyText: string) => {
+    void catalogSize;
     const items = ids
-      .map((id) => REELS_BY_ID[id])
+      .map((id) => getReelById(id))
       .filter((r): r is CuratedReel => Boolean(r));
 
     if (items.length === 0) {
@@ -230,10 +233,13 @@ export function SavedTab({
               className="flex items-center gap-2 rounded-2xl border border-white/10 bg-[#171411] p-3"
             >
               <input
+                id="saved-new-collection-name"
+                name="collectionName"
                 type="text"
                 value={newColName}
                 onChange={(e) => setNewColName(e.target.value)}
                 placeholder="Create a new collection (e.g., Gratitude, Mary, Peace)"
+                aria-label="Create a new collection"
                 maxLength={40}
                 className="min-h-[38px] flex-1 bg-transparent px-2 text-xs text-[#FAF5EA] placeholder:text-[#8E8371] focus:outline-none"
               />

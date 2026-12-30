@@ -1,4 +1,4 @@
-const CACHE_NAME = 'verbum-offline-v3';
+const CACHE_NAME = 'verbum-offline-v4';
 const IS_LOCALHOST =
   self.location.hostname === 'localhost' ||
   self.location.hostname === '127.0.0.1';
@@ -58,9 +58,9 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Cache-first for static 73-book Bible JSONs, artwork images, and icons
+  // Cache-first for static 73-book Bible JSONs, 10,000 one-liners catalog, artwork, and icons
   if (
-    url.pathname.startsWith('/data/bibles/') ||
+    url.pathname.startsWith('/data/') ||
     url.pathname.startsWith('/media/art/') ||
     url.pathname.startsWith('/media/posters/') ||
     url.pathname.startsWith('/icons/')

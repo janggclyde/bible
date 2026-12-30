@@ -147,6 +147,8 @@ export function CollectionsSheet({
             className="flex items-center gap-2 border-t border-[#DFBE78]/12 px-5 py-4"
           >
             <input
+              id="sheet-new-collection-name"
+              name="collectionName"
               type="text"
               value={newName}
               onChange={(e) => setNewName(e.target.value)}

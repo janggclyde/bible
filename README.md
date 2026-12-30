@@ -9,8 +9,9 @@
   - **DRB** (Douay-Rheims, Challoner revision)
   - **CPDV** (Catholic Public Domain Version)
   - Includes all 7 Deuterocanonical books (*Tobit, Judith, Wisdom, Sirach, Baruch, 1 & 2 Maccabees*) plus Greek Esther & Daniel, with automatic Hebrew ↔ Vulgate Psalm numbering alignment.
-- **Empowering One-Liners & Uplifting Reels Feed:**
-  - 110 curated uplifting Roman Catholic passages—including **66 bold, empowering one-liners** with a dedicated **One-Liners** filter pill and monumental serif display typography.
+- **10,000 Empowering One-Liners & Virtualized Reels Feed:**
+  - **10,000 unique empowering Roman Catholic one-liners** spanning all 73 books across WEB-CE, DRB, and CPDV (66 hand-crafted flagship one-liners + 9,934 cross-translation-aligned one-liners loaded on demand from `/data/one-liners-10000.json`, alongside 44 multi-verse classics = 10,044 total Reels).
+  - Dedicated **One-Liners · 10K** filter pill, monumental serif display typography, **O(1) virtualized scroll-snap rendering** (mounting at most 7 cards in the DOM), **Shuffle**, and **Quick Jump (`G`)** to jump straight to any verse from `1` to `10,000`.
 - **Layered Cinematic Motion, Free-License Bible Videos & 3 Visual Themes:**
   - Switch anytime between **Classical Art**, **Dark Contemplative**, and **Warm Parchment**.
   - Hybrid media library combining **9 free-license live-action Bible, Holy Land, and Catholic sacred videos** from Wikimedia Commons (CC0 Public Domain, CC BY 2.0/4.0, CC BY-SA 3.0/4.0 — including the Sea of Galilee, a sanctuary vigil candle, St. Peter's in the Vatican, Cathedral Basilica of the Immaculate Conception, Cologne Cathedral, Basilica of Saint Nicholas, Basilica of the Sacred Heart, Mediterranean olive groves, and a handcrafted Nativity crèche) alongside 9 CC0 museum sacred paintings and ambient loops with volumetric canvas light motes.

@@ -1,7 +1,21 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
-import { ChevronDown, ChevronUp, Palette } from 'lucide-react';
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react';
+import {
+  ChevronDown,
+  ChevronUp,
+  Hash,
+  Palette,
+  Shuffle,
+  X,
+} from 'lucide-react';
 import type {
   CuratedReel,
   MoodId,
@@ -18,6 +32,8 @@ interface ReelsFeedProps {
   showMoodBar?: boolean;
   headerBadge?: string;
   dailyFeaturedId?: string;
+  shuffleNonce?: number;
+  onShuffle?: () => void;
   theme: ThemeId;
   translation: TranslationId;
   likedSet: Set<string>;
@@ -41,6 +57,9 @@ const THEME_SHORT: Record<ThemeId, string> = {
   parchment: 'Parchment',
 };
 
+/** Render at most 2 * OVERSCAN + 1 = 7 ReelCard DOM nodes even across 10,000+ verses. */
+const VIRTUAL_OVERSCAN = 3;
+
 export function ReelsFeed({
   reels,
   activeMood = 'all',
@@ -48,6 +67,8 @@ export function ReelsFeed({
   showMoodBar = true,
   headerBadge,
   dailyFeaturedId,
+  shuffleNonce = 0,
+  onShuffle,
   theme,
   translation,
   likedSet,
@@ -66,19 +87,85 @@ export function ReelsFeed({
 }: ReelsFeedProps) {
   const trackRef = useRef<HTMLDivElement | null>(null);
   const [activeIndex, setActiveIndex] = useState(0);
+  const [slideHeight, setSlideHeight] = useState(0);
   const [liveStatus, setLiveStatus] = useState('');
+  const [jumpOpen, setJumpOpen] = useState(false);
+  const [jumpInput, setJumpInput] = useState('');
+  const [jumpTick, setJumpTick] = useState(0);
   const hasInteractedRef = useRef(false);
+  const activeIndexRef = useRef(0);
+  const pendingJumpRef = useRef<number | null>(null);
+  const suppressScrollUntilRef = useRef(0);
 
   const safeIndex = Math.min(activeIndex, Math.max(0, reels.length - 1));
+  activeIndexRef.current = safeIndex;
   const currentReel = reels[safeIndex];
 
-  // Reset scroll position smoothly when the feed mood/list changes
-  useEffect(() => {
+  const performInstantJump = useCallback((clampedIdx: number) => {
+    pendingJumpRef.current = clampedIdx;
+    suppressScrollUntilRef.current =
+      typeof performance !== 'undefined' ? performance.now() + 200 : 0;
+    setActiveIndex(clampedIdx);
+    setJumpTick((t) => t + 1);
+  }, []);
+
+  // Measure exact vertical stage height for O(1) virtualized scroll-snap positioning
+  useLayoutEffect(() => {
     const track = trackRef.current;
     if (!track) return;
-    track.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
-    setActiveIndex(0);
-  }, [activeMood, reels.length > 0 ? reels[0]?.id : 'empty']);
+
+    const updateHeight = () => {
+      const nextH = track.clientHeight;
+      if (nextH > 0) {
+        setSlideHeight((prev) => {
+          if (prev > 0 && prev !== nextH) {
+            const prevBehavior = track.style.scrollBehavior;
+            const prevSnap = track.style.scrollSnapType;
+            track.style.scrollBehavior = 'auto';
+            track.style.scrollSnapType = 'none';
+            track.scrollTop = activeIndexRef.current * nextH;
+            void track.offsetTop;
+            track.style.scrollSnapType = prevSnap;
+            track.style.scrollBehavior = prevBehavior;
+          }
+          return nextH;
+        });
+      }
+    };
+
+    updateHeight();
+    const ro = new ResizeObserver(updateHeight);
+    ro.observe(track);
+    return () => ro.disconnect();
+  }, []);
+
+  // Apply instant long-range jumps AFTER React has mounted the target slide window
+  useLayoutEffect(() => {
+    const targetIdx = pendingJumpRef.current;
+    if (targetIdx === null) return;
+    const track = trackRef.current;
+    if (!track) return;
+    const h = slideHeight > 0 ? slideHeight : track.clientHeight;
+    if (h <= 0) return;
+
+    pendingJumpRef.current = null;
+    const prevBehavior = track.style.scrollBehavior;
+    const prevSnap = track.style.scrollSnapType;
+    track.style.scrollBehavior = 'auto';
+    track.style.scrollSnapType = 'none';
+    track.scrollTop = targetIdx * h;
+    void track.offsetTop;
+    track.style.scrollSnapType = prevSnap;
+    track.style.scrollBehavior = prevBehavior;
+  }, [jumpTick, slideHeight]);
+
+  // Reset scroll to slide 0 ONLY when mood, shuffle, or opening verse genuinely changes
+  // (hydrating the full 10,000 one-liners keeps slide 0 unchanged so scroll never jumps)
+  const firstReelId = reels.length > 0 ? reels[0].id : 'empty';
+  useEffect(() => {
+    performInstantJump(0);
+    setJumpOpen(false);
+  }, [activeMood, shuffleNonce, firstReelId, performInstantJump]);
 
   // Notify parent when active reel settles
   useEffect(() => {
@@ -87,23 +174,25 @@ export function ReelsFeed({
     }
   }, [currentReel, safeIndex, onActiveReelChange]);
 
-  // Modern Web Guidance: use scrollsnapchange where supported, fallback to IntersectionObserver
+  // Combine Modern Web Guidance scrollsnapchange with rAF-throttled scroll tracking
+  // so fast flicks and long scrollbar drags across 10,000 slides stay 60fps smooth
   useEffect(() => {
     const track = trackRef.current;
     if (!track || reels.length === 0) return;
 
-    const handleSnapIndex = (nextIdx: number) => {
-      if (Number.isNaN(nextIdx) || nextIdx < 0 || nextIdx >= reels.length) return;
+    const commitIndex = (nextIdx: number, announce = false) => {
+      if (Number.isNaN(nextIdx)) return;
+      const clamped = Math.max(0, Math.min(reels.length - 1, nextIdx));
       setActiveIndex((prev) => {
-        if (prev !== nextIdx && hasInteractedRef.current) {
-          const r = reels[nextIdx];
+        if (prev !== clamped && announce && hasInteractedRef.current) {
+          const r = reels[clamped];
           if (r) {
             setLiveStatus(
-              `Verse ${nextIdx + 1} of ${reels.length}: ${r.citation[translation]}`,
+              `Verse ${clamped + 1} of ${reels.length}: ${r.citation[translation]}`,
             );
           }
         }
-        return nextIdx;
+        return clamped;
       });
     };
 
@@ -113,38 +202,55 @@ export function ReelsFeed({
     track.addEventListener('pointerdown', markInteracted, { passive: true });
     track.addEventListener('wheel', markInteracted, { passive: true });
 
+    let rafId = 0;
+    const onScroll = () => {
+      if (
+        pendingJumpRef.current !== null ||
+        performance.now() < suppressScrollUntilRef.current
+      ) {
+        return;
+      }
+      if (rafId !== 0) return;
+      rafId = window.requestAnimationFrame(() => {
+        rafId = 0;
+        if (
+          pendingJumpRef.current !== null ||
+          performance.now() < suppressScrollUntilRef.current
+        ) {
+          return;
+        }
+        const h = track.clientHeight;
+        if (h <= 0) return;
+        const approxIdx = Math.round(track.scrollTop / h);
+        commitIndex(approxIdx, false);
+      });
+    };
+    track.addEventListener('scroll', onScroll, { passive: true });
+
+    let onSnapChange: ((ev: Event) => void) | null = null;
     if ('onscrollsnapchange' in HTMLElement.prototype) {
-      const onSnapChange = (ev: Event) => {
+      onSnapChange = (ev: Event) => {
+        if (
+          pendingJumpRef.current !== null ||
+          performance.now() < suppressScrollUntilRef.current
+        ) {
+          return;
+        }
         const snapTarget = (ev as Event & { snapTargetBlock?: HTMLElement | null })
           .snapTargetBlock;
         if (!snapTarget) return;
         const idx = Number(snapTarget.dataset.reelIndex);
-        handleSnapIndex(idx);
+        commitIndex(idx, true);
       };
       track.addEventListener('scrollsnapchange', onSnapChange);
-      return () => {
-        track.removeEventListener('scrollsnapchange', onSnapChange);
-        track.removeEventListener('pointerdown', markInteracted);
-        track.removeEventListener('wheel', markInteracted);
-      };
     }
 
-    const slides = track.querySelectorAll<HTMLElement>('[data-reel-index]');
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting && entry.intersectionRatio >= 0.6) {
-            const idx = Number((entry.target as HTMLElement).dataset.reelIndex);
-            handleSnapIndex(idx);
-          }
-        }
-      },
-      { root: track, threshold: [0.6, 0.85] },
-    );
-
-    slides.forEach((el) => observer.observe(el));
     return () => {
-      observer.disconnect();
+      if (rafId !== 0) window.cancelAnimationFrame(rafId);
+      track.removeEventListener('scroll', onScroll);
+      if (onSnapChange) {
+        track.removeEventListener('scrollsnapchange', onSnapChange);
+      }
       track.removeEventListener('pointerdown', markInteracted);
       track.removeEventListener('wheel', markInteracted);
     };
@@ -156,22 +262,35 @@ export function ReelsFeed({
       if (!track || reels.length === 0) return;
       const clamped = Math.max(0, Math.min(reels.length - 1, targetIdx));
       hasInteractedRef.current = true;
-      const slide = track.querySelector<HTMLElement>(
-        `[data-reel-index="${clamped}"]`,
-      );
-      if (!slide) return;
+
+      const h = slideHeight > 0 ? slideHeight : track.clientHeight;
+      if (h <= 0) return;
+
+      const distance = Math.abs(clamped - activeIndexRef.current);
       const prefersReduced = window.matchMedia(
         '(prefers-reduced-motion: reduce)',
       ).matches;
-      track.scrollTo({
-        top: slide.offsetTop,
-        behavior: prefersReduced ? 'auto' : 'smooth',
-      });
+
+      if (distance > 2 || prefersReduced) {
+        // Instant jump across hundreds/thousands of verses: mount target window first, then jump in useLayoutEffect
+        performInstantJump(clamped);
+        const r = reels[clamped];
+        if (r) {
+          setLiveStatus(
+            `Verse ${clamped + 1} of ${reels.length}: ${r.citation[translation]}`,
+          );
+        }
+      } else {
+        track.scrollTo({
+          top: clamped * h,
+          behavior: 'smooth',
+        });
+      }
     },
-    [reels.length],
+    [reels, slideHeight, translation, performInstantJump],
   );
 
-  // Desktop keyboard navigation (ArrowUp/Down, J/K, Space for Clean View)
+  // Desktop keyboard navigation (ArrowUp/Down, J/K, G for Jump, Space for Clean View)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       const tag = (e.target as HTMLElement | null)?.tagName;
@@ -190,6 +309,10 @@ export function ReelsFeed({
       } else if (e.key === 'ArrowUp' || e.key === 'k' || e.key === 'K') {
         e.preventDefault();
         scrollToSlide(safeIndex - 1);
+      } else if (e.key === 'g' || e.key === 'G') {
+        e.preventDefault();
+        setJumpInput(String(safeIndex + 1));
+        setJumpOpen((open) => !open);
       } else if (e.key === ' ' && tag !== 'BUTTON' && tag !== 'A') {
         e.preventDefault();
         onCleanViewChange(!cleanView);
@@ -199,7 +322,33 @@ export function ReelsFeed({
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [safeIndex, scrollToSlide, cleanView, onCleanViewChange]);
 
+  // Compute the O(1) visible slice of slides to mount in the DOM
+  const visibleIndices = useMemo(() => {
+    if (reels.length === 0) return [];
+    if (slideHeight <= 0) {
+      // Pre-measurement SSR / initial frame: mount just top 3 slides
+      const initialCount = Math.min(3, reels.length);
+      return Array.from({ length: initialCount }, (_, i) => i);
+    }
+    const start = Math.max(0, safeIndex - VIRTUAL_OVERSCAN);
+    const end = Math.min(reels.length - 1, safeIndex + VIRTUAL_OVERSCAN);
+    const out: number[] = [];
+    for (let i = start; i <= end; i++) out.push(i);
+    return out;
+  }, [reels.length, safeIndex, slideHeight]);
+
+  const handleJumpSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const parsed = Number.parseInt(jumpInput.replace(/[^\d]/g, ''), 10);
+    if (Number.isNaN(parsed)) return;
+    const clampedIdx = Math.max(0, Math.min(reels.length - 1, parsed - 1));
+    scrollToSlide(clampedIdx);
+    setJumpOpen(false);
+  };
+
   const isParchment = theme === 'parchment';
+  const formattedIndex = (safeIndex + 1).toLocaleString();
+  const formattedTotal = reels.length.toLocaleString();
 
   return (
     <section
@@ -244,27 +393,75 @@ export function ReelsFeed({
                   {headerBadge}
                 </span>
               )}
+              {!headerBadge && reels.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setJumpInput(String(safeIndex + 1));
+                    setJumpOpen((v) => !v);
+                  }}
+                  aria-label={`Verse ${formattedIndex} of ${formattedTotal}. Click to jump to any verse`}
+                  className="inline-flex min-h-[26px] items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold tabular-nums tracking-wider backdrop-blur-md transition hover:scale-[1.02] md:hidden"
+                  style={{
+                    backgroundColor: isParchment
+                      ? 'rgba(255,250,240,0.82)'
+                      : 'rgba(16,13,10,0.52)',
+                    borderColor: isParchment
+                      ? 'rgba(139,46,46,0.24)'
+                      : 'rgba(235,208,147,0.28)',
+                    color: isParchment ? '#8B2E2E' : '#EBD093',
+                  }}
+                >
+                  <span>
+                    {formattedIndex}/{formattedTotal}
+                  </span>
+                </button>
+              )}
             </div>
 
-            <button
-              type="button"
-              id="theme-quick-switch"
-              onClick={onCycleTheme}
-              aria-label={`Switch visual theme (currently ${THEME_SHORT[theme]})`}
-              className="pointer-events-auto inline-flex min-h-[34px] items-center gap-1.5 rounded-full border px-3 py-1 text-[11px] font-medium backdrop-blur-md transition hover:scale-[1.02] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DFBE78]"
-              style={{
-                backgroundColor: isParchment
-                  ? 'rgba(255,250,240,0.82)'
-                  : 'rgba(16,13,10,0.52)',
-                borderColor: isParchment
-                  ? 'rgba(36,27,19,0.2)'
-                  : 'rgba(235,208,147,0.28)',
-                color: isParchment ? '#241B13' : '#F4ECE0',
-              }}
-            >
-              <Palette className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>{THEME_SHORT[theme]}</span>
-            </button>
+            <div className="pointer-events-auto flex items-center gap-1.5">
+              {onShuffle && (
+                <button
+                  type="button"
+                  id="mobile-shuffle-btn"
+                  onClick={onShuffle}
+                  aria-label="Shuffle Bible one-liners"
+                  title="Shuffle verses"
+                  className="inline-flex min-h-[34px] min-w-[34px] items-center justify-center rounded-full border backdrop-blur-md transition hover:scale-[1.02] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DFBE78] md:hidden"
+                  style={{
+                    backgroundColor: isParchment
+                      ? 'rgba(255,250,240,0.82)'
+                      : 'rgba(16,13,10,0.52)',
+                    borderColor: isParchment
+                      ? 'rgba(36,27,19,0.2)'
+                      : 'rgba(235,208,147,0.28)',
+                    color: isParchment ? '#241B13' : '#F4ECE0',
+                  }}
+                >
+                  <Shuffle className="h-3.5 w-3.5" aria-hidden="true" />
+                </button>
+              )}
+
+              <button
+                type="button"
+                id="theme-quick-switch"
+                onClick={onCycleTheme}
+                aria-label={`Switch visual theme (currently ${THEME_SHORT[theme]})`}
+                className="inline-flex min-h-[34px] items-center gap-1.5 rounded-full border px-3 py-1 text-[11px] font-medium backdrop-blur-md transition hover:scale-[1.02] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DFBE78]"
+                style={{
+                  backgroundColor: isParchment
+                    ? 'rgba(255,250,240,0.82)'
+                    : 'rgba(16,13,10,0.52)',
+                  borderColor: isParchment
+                    ? 'rgba(36,27,19,0.2)'
+                    : 'rgba(235,208,147,0.28)',
+                  color: isParchment ? '#241B13' : '#F4ECE0',
+                }}
+              >
+                <Palette className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>{THEME_SHORT[theme]}</span>
+              </button>
+            </div>
           </div>
 
           {showMoodBar && onSelectMood && (
@@ -297,9 +494,48 @@ export function ReelsFeed({
               })}
             </nav>
           )}
+
+          {/* Compact Jump-to-Verse Overlay (for effortlessly jumping across 10,000 one-liners) */}
+          {jumpOpen && (
+            <form
+              onSubmit={handleJumpSubmit}
+              className="pointer-events-auto mt-1 flex items-center gap-2 self-start rounded-2xl border border-[#DFBE78]/35 bg-[#15120E]/92 px-3 py-2 text-[#FAF5EA] shadow-2xl backdrop-blur-xl"
+            >
+              <Hash className="h-3.5 w-3.5 text-[#DFBE78]" aria-hidden="true" />
+              <label htmlFor="reel-jump-input" className="sr-only">
+                Jump to verse number (1 to {reels.length})
+              </label>
+              <input
+                id="reel-jump-input"
+                type="number"
+                min={1}
+                max={reels.length}
+                value={jumpInput}
+                onChange={(e) => setJumpInput(e.target.value)}
+                placeholder={`1–${reels.length}`}
+                autoFocus
+                className="w-24 rounded-lg border border-white/15 bg-black/45 px-2 py-1 text-xs font-semibold tabular-nums text-[#FAF5EA] focus:border-[#DFBE78] focus:outline-none"
+              />
+              <button
+                type="submit"
+                id="reel-jump-submit"
+                className="rounded-lg bg-[#DFBE78] px-2.5 py-1 text-[11px] font-semibold text-[#17120B] transition hover:bg-[#EBD093]"
+              >
+                Go
+              </button>
+              <button
+                type="button"
+                onClick={() => setJumpOpen(false)}
+                aria-label="Close jump input"
+                className="rounded-lg p-1 text-[#C2B7A5] hover:bg-white/10 hover:text-white"
+              >
+                <X className="h-3.5 w-3.5" />
+              </button>
+            </form>
+          )}
         </header>
 
-        {/* Scroll-Snap Vertical Feed */}
+        {/* Virtualized Scroll-Snap Vertical Feed (O(1) DOM size for 10,000+ verses) */}
         <div
           ref={trackRef}
           tabIndex={0}
@@ -307,31 +543,64 @@ export function ReelsFeed({
           aria-label="Swipeable Bible verses"
           className="reels-track h-full w-full focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-[#DFBE78]"
         >
-          {reels.map((reel, idx) => (
-            <ReelCard
-              key={reel.id}
-              reel={reel}
-              index={idx}
-              total={reels.length}
-              active={idx === safeIndex}
-              theme={theme}
-              translation={translation}
-              isLiked={likedSet.has(reel.id)}
-              isSaved={savedSet.has(reel.id)}
-              isDailyFeatured={
-                activeMood === 'all' && dailyFeaturedId === reel.id && idx === 0
-              }
-              motionPaused={motionPaused}
-              cleanView={cleanView}
-              onCleanViewChange={onCleanViewChange}
-              onToggleLike={onToggleLike}
-              onOpenSave={onOpenSave}
-              onOpenContext={onOpenContext}
-              onOpenShare={onOpenShare}
-              onCycleTranslation={onCycleTranslation}
-              onToggleMotionPaused={onToggleMotionPaused}
-            />
-          ))}
+          <div
+            style={
+              slideHeight > 0
+                ? {
+                    position: 'relative',
+                    width: '100%',
+                    height: `${reels.length * slideHeight}px`,
+                  }
+                : { height: '100%', width: '100%' }
+            }
+          >
+            {visibleIndices.map((idx) => {
+              const reel = reels[idx];
+              if (!reel) return null;
+              const isSlideActive = idx === safeIndex;
+              const isSlideNear = Math.abs(idx - safeIndex) === 1;
+              return (
+                <ReelCard
+                  key={reel.id}
+                  reel={reel}
+                  index={idx}
+                  total={reels.length}
+                  active={isSlideActive}
+                  nearActive={isSlideNear}
+                  slideStyle={
+                    slideHeight > 0
+                      ? {
+                          position: 'absolute',
+                          top: `${idx * slideHeight}px`,
+                          left: 0,
+                          right: 0,
+                          height: `${slideHeight}px`,
+                        }
+                      : undefined
+                  }
+                  theme={theme}
+                  translation={translation}
+                  isLiked={likedSet.has(reel.id)}
+                  isSaved={savedSet.has(reel.id)}
+                  isDailyFeatured={
+                    activeMood === 'all' &&
+                    shuffleNonce === 0 &&
+                    dailyFeaturedId === reel.id &&
+                    idx === 0
+                  }
+                  motionPaused={motionPaused}
+                  cleanView={cleanView}
+                  onCleanViewChange={onCleanViewChange}
+                  onToggleLike={onToggleLike}
+                  onOpenSave={onOpenSave}
+                  onOpenContext={onOpenContext}
+                  onOpenShare={onOpenShare}
+                  onCycleTranslation={onCycleTranslation}
+                  onToggleMotionPaused={onToggleMotionPaused}
+                />
+              );
+            })}
+          </div>
         </div>
 
         {/* Clean View restore banner */}
@@ -348,7 +617,7 @@ export function ReelsFeed({
         )}
       </div>
 
-      {/* Desktop Prev/Next Navigation Controls Beside the 9:16 Stage */}
+      {/* Desktop Prev/Next, Jump & Shuffle Controls Beside the 9:16 Stage */}
       <div
         className={`hidden flex-col items-center gap-3 pl-5 transition-opacity duration-200 md:flex ${
           cleanView ? 'opacity-0 pointer-events-none' : 'opacity-100'
@@ -365,9 +634,19 @@ export function ReelsFeed({
           <ChevronUp className="h-5 w-5" />
         </button>
 
-        <span className="text-[11px] font-medium tabular-nums text-[#C2B7A5]">
-          {safeIndex + 1}/{reels.length}
-        </span>
+        <button
+          type="button"
+          id="reel-counter-btn"
+          onClick={() => {
+            setJumpInput(String(safeIndex + 1));
+            setJumpOpen((v) => !v);
+          }}
+          title="Jump to any verse number (G)"
+          aria-label={`Verse ${formattedIndex} of ${formattedTotal}. Click to jump`}
+          className="rounded-full border border-[#DFBE78]/20 bg-[#191511]/75 px-2.5 py-1 text-[11px] font-semibold tabular-nums text-[#E4D5B8] transition hover:border-[#DFBE78]/50 hover:text-[#F8E7BF] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DFBE78]"
+        >
+          {formattedIndex}/{formattedTotal}
+        </button>
 
         <button
           type="button"
@@ -380,8 +659,22 @@ export function ReelsFeed({
           <ChevronDown className="h-5 w-5" />
         </button>
 
-        <div className="mt-3 flex flex-col items-center gap-1 text-center text-[10px] tracking-wider text-[#9A8E7D] uppercase">
+        {onShuffle && (
+          <button
+            type="button"
+            id="reel-shuffle-btn"
+            onClick={onShuffle}
+            title="Shuffle all 10,000 one-liners"
+            aria-label="Shuffle Bible verses"
+            className="mt-1 flex h-10 w-10 items-center justify-center rounded-full border border-[#DFBE78]/22 bg-[#191511]/80 text-[#DFBE78] backdrop-blur-md transition hover:border-[#DFBE78]/55 hover:bg-[#241E17] active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DFBE78]"
+          >
+            <Shuffle className="h-4 w-4" />
+          </button>
+        )}
+
+        <div className="mt-2 flex flex-col items-center gap-1 text-center text-[10px] tracking-wider text-[#9A8E7D] uppercase">
           <span>↑ ↓ / J K</span>
+          <span>G · Jump</span>
           <span>Space · Clean</span>
         </div>
       </div>

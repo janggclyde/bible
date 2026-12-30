@@ -25,7 +25,12 @@ import {
   saveLikedIds,
   savePreferences,
 } from '@/lib/storage';
-import { buildOrderedFeed, getDailyFeaturedReel } from '@/lib/reels';
+import {
+  buildOrderedFeed,
+  CURATED_REELS,
+  getDailyFeaturedReel,
+  loadExtendedOneLiners,
+} from '@/lib/reels';
 import { getMediaAsset } from '@/lib/media';
 import { getLiturgicalDay, LITURGICAL_COLOR_STYLES } from '@/lib/liturgy';
 import { TRANSLATION_LABELS } from '@/lib/canon';
@@ -39,12 +44,13 @@ import { ShareSheet } from './ShareSheet';
 
 interface VerbumAppProps {
   initialReelId?: string;
+  initialReel?: CuratedReel;
 }
 
 const TRANSLATION_ORDER: TranslationId[] = ['webce', 'drb', 'cpdv'];
 const THEME_ORDER: ThemeId[] = ['classical', 'dark', 'parchment'];
 
-export function VerbumApp({ initialReelId }: VerbumAppProps) {
+export function VerbumApp({ initialReelId, initialReel }: VerbumAppProps) {
   const [activeTab, setActiveTab] = useState<NavTab>('reels');
   const [activeMood, setActiveMood] = useState<MoodId>('all');
   const [prefs, setPrefs] = useState<UserPreferences>(DEFAULT_PREFS);
@@ -52,6 +58,10 @@ export function VerbumApp({ initialReelId }: VerbumAppProps) {
   const [collections, setCollections] =
     useState<SavedCollection[]>(DEFAULT_COLLECTIONS);
   const [cleanView, setCleanView] = useState(false);
+
+  // Full 10,044-Reel catalog (110 flagship immediately for instant SSR, then +9,934 one-liners)
+  const [extendedReels, setExtendedReels] = useState<CuratedReel[]>([]);
+  const [shuffleNonce, setShuffleNonce] = useState(0);
 
   // Feed ordering state (hydrated on client so fresh daily mix respects local seen history)
   const [sessionSeed] = useState(() => {
@@ -62,12 +72,15 @@ export function VerbumApp({ initialReelId }: VerbumAppProps) {
   const [moodAffinitySnapshot, setMoodAffinitySnapshot] = useState<
     Record<string, number>
   >({});
-  const [customTopReel, setCustomTopReel] = useState<CuratedReel | null>(null);
+  const [customTopReel, setCustomTopReel] = useState<CuratedReel | null>(
+    initialReel ?? null,
+  );
   const [priorityReelId, setPriorityReelId] = useState<string | undefined>(
     initialReelId,
   );
-  const [activeBackdropMediaId, setActiveBackdropMediaId] =
-    useState<string>('art-nativity');
+  const [activeBackdropMediaId, setActiveBackdropMediaId] = useState<string>(
+    initialReel?.mediaId ?? 'art-nativity',
+  );
 
   // Bible deep-jump state
   const [bibleJump, setBibleJump] = useState<{
@@ -83,13 +96,24 @@ export function VerbumApp({ initialReelId }: VerbumAppProps) {
   const [saveModalReel, setSaveModalReel] = useState<CuratedReel | null>(null);
   const [shareModalReel, setShareModalReel] = useState<CuratedReel | null>(null);
 
-  // Hydrate local preferences & register offline PWA service worker
+  // Hydrate local preferences, load full 10,000 one-liners catalog & register PWA SW
   useEffect(() => {
+    let cancelled = false;
     setPrefs(loadPreferences());
     setLikedIds(loadLikedIds());
     setCollections(loadCollections());
     setSeenSnapshot(loadSeenIds());
     setMoodAffinitySnapshot(loadMoodAffinity());
+
+    loadExtendedOneLiners()
+      .then((extra) => {
+        if (!cancelled) {
+          setExtendedReels(extra);
+        }
+      })
+      .catch(() => {
+        // Gracefully remain on flagship curated Reels if offline & uncached
+      });
 
     if ('serviceWorker' in navigator) {
       const isLocalHost =
@@ -106,6 +130,9 @@ export function VerbumApp({ initialReelId }: VerbumAppProps) {
         });
       }
     }
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   const updatePrefs = useCallback((patch: Partial<UserPreferences>) => {
@@ -148,6 +175,14 @@ export function VerbumApp({ initialReelId }: VerbumAppProps) {
 
   const dailyFeatured = useMemo(() => getDailyFeaturedReel(), []);
 
+  const allReels = useMemo(
+    () =>
+      extendedReels.length > 0
+        ? [...CURATED_REELS, ...extendedReels]
+        : CURATED_REELS,
+    [extendedReels],
+  );
+
   const orderedReels = useMemo(() => {
     const base = buildOrderedFeed({
       mood: activeMood,
@@ -155,6 +190,8 @@ export function VerbumApp({ initialReelId }: VerbumAppProps) {
       moodAffinity: moodAffinitySnapshot,
       priorityReelId,
       sessionSeed,
+      shuffleNonce,
+      allReels,
     });
     if (customTopReel) {
       return [customTopReel, ...base.filter((r) => r.id !== customTopReel.id)];
@@ -166,6 +203,8 @@ export function VerbumApp({ initialReelId }: VerbumAppProps) {
     moodAffinitySnapshot,
     priorityReelId,
     sessionSeed,
+    shuffleNonce,
+    allReels,
     customTopReel,
   ]);
 
@@ -379,6 +418,12 @@ export function VerbumApp({ initialReelId }: VerbumAppProps) {
               setPriorityReelId(undefined);
             }}
             dailyFeaturedId={dailyFeatured.id}
+            shuffleNonce={shuffleNonce}
+            onShuffle={() => {
+              setCustomTopReel(null);
+              setPriorityReelId(undefined);
+              setShuffleNonce((n) => n + 1);
+            }}
             theme={prefs.theme}
             translation={prefs.translation}
             likedSet={likedSet}
@@ -437,6 +482,7 @@ export function VerbumApp({ initialReelId }: VerbumAppProps) {
             prefs={prefs}
             likedIds={likedIds}
             collections={collections}
+            catalogSize={allReels.length}
             onUpdatePrefs={updatePrefs}
             onCreateCollection={(name) => handleCreateCollection(name)}
             onDeleteCollection={handleDeleteCollection}

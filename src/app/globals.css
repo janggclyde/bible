@@ -61,6 +61,7 @@
    ============================================================ */
 .reels-track {
   overflow-y: auto;
+  overflow-anchor: none;
   scroll-snap-type: y mandatory;
   overscroll-behavior-y: contain;
   touch-action: manipulation;
@@ -81,6 +82,7 @@
 .reel-slide {
   scroll-snap-align: start;
   scroll-snap-stop: always;
+  contain: layout style paint;
 }
 
 /* Subtle custom scrollbars for reading drawers and Bible chapters */

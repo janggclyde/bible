@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { REELS_BY_ID } from '@/lib/reels';
+import { getServerReelById } from '@/lib/reels-server';
 import { VerbumApp } from '@/components/VerbumApp';
 
 interface VersePageProps {
@@ -10,13 +10,13 @@ export async function generateMetadata({
   params,
 }: VersePageProps): Promise<Metadata> {
   const { slug } = await params;
-  const reel = REELS_BY_ID[decodeURIComponent(slug)];
+  const reel = getServerReelById(decodeURIComponent(slug));
 
   if (!reel) {
     return {
       title: 'Roman Catholic Scripture Reels',
       description:
-        'Scroll uplifting 73-book Roman Catholic Bible verses with sacred art and Saint wisdom.',
+        'Scroll 10,000 uplifting 73-book Roman Catholic Bible one-liners with sacred art, live-action Holy Land videos, and Saint wisdom.',
     };
   }
 
@@ -41,5 +41,7 @@ export async function generateMetadata({
 
 export default async function VerseDeepLinkPage({ params }: VersePageProps) {
   const { slug } = await params;
-  return <VerbumApp initialReelId={decodeURIComponent(slug)} />;
+  const decoded = decodeURIComponent(slug);
+  const initialReel = getServerReelById(decoded);
+  return <VerbumApp initialReelId={decoded} initialReel={initialReel} />;
 }
