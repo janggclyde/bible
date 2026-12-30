@@ -135,7 +135,7 @@ const DEC_29_READINGS: MassReadingRef[] = [
     verseStart: 3,
     verseEnd: 11,
     mood: 'kindness',
-    mediaId: 'vid-candlelight',
+    mediaId: 'vid-sanctuary-candle',
     teaser: 'St. John · CCC 1825',
     ccc: [
       {
@@ -159,7 +159,7 @@ const DEC_29_READINGS: MassReadingRef[] = [
     verseEnd: 6,
     responseRefrain: 'Let the heavens be glad and the earth rejoice!',
     mood: 'joy',
-    mediaId: 'vid-golden-rays',
+    mediaId: 'vid-cologne-cathedral',
     teaser: 'St. Augustine · CCC 2639',
     ccc: [
       {
@@ -182,7 +182,7 @@ const DEC_29_READINGS: MassReadingRef[] = [
     verseStart: 22,
     verseEnd: 35,
     mood: 'peace',
-    mediaId: 'art-nativity',
+    mediaId: 'vid-nativity-creche',
     teaser: 'St. Cyril · CCC 529',
     ccc: [
       {

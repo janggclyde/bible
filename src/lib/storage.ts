@@ -97,7 +97,10 @@ export function loadMoodAffinity(): Record<string, number> {
   return safeRead<Record<string, number>>(KEYS.moodAffinity, {});
 }
 
-export function boostMoodAffinity(mood: Exclude<MoodId, 'all'>, delta = 1): void {
+export function boostMoodAffinity(
+  mood: Exclude<MoodId, 'all' | 'oneliners'>,
+  delta = 1,
+): void {
   const current = loadMoodAffinity();
   current[mood] = Math.max(0, (current[mood] ?? 0) + delta);
   safeWrite(KEYS.moodAffinity, current);

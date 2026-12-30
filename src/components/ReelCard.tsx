@@ -133,13 +133,15 @@ export function ReelCard({
   // Scale serif display typography harmoniously to passage length so every Reel breathes
   const charCount = verseText.length;
   const verseSizeClass =
-    charCount < 110
-      ? 'text-[1.85rem] sm:text-[2.1rem] leading-[1.34]'
-      : charCount < 210
-        ? 'text-[1.52rem] sm:text-[1.72rem] leading-[1.42]'
-        : charCount < 320
-          ? 'text-[1.32rem] sm:text-[1.46rem] leading-[1.48]'
-          : 'text-[1.15rem] sm:text-[1.26rem] leading-[1.52]';
+    charCount < 72
+      ? 'text-[2.15rem] sm:text-[2.45rem] leading-[1.24]'
+      : charCount < 115
+        ? 'text-[1.82rem] sm:text-[2.08rem] leading-[1.32]'
+        : charCount < 210
+          ? 'text-[1.5rem] sm:text-[1.7rem] leading-[1.4]'
+          : charCount < 320
+            ? 'text-[1.3rem] sm:text-[1.44rem] leading-[1.46]'
+            : 'text-[1.14rem] sm:text-[1.24rem] leading-[1.5]';
 
   const effectivePaused = motionPaused || cleanView;
 

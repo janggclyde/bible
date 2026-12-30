@@ -12,29 +12,32 @@ export const MOOD_OPTIONS: {
   label: string;
   tagline: string;
 }[] = [
-  { id: 'all', label: 'For You', tagline: 'Uplifting daily mix' },
+  { id: 'all', label: 'For You', tagline: 'Empowering daily mix' },
+  { id: 'oneliners', label: 'One-Liners', tagline: 'Bold, punchy lines' },
+  { id: 'courage', label: 'Courage', tagline: 'Quiet strength' },
   { id: 'hope', label: 'Hope', tagline: 'Light for tomorrow' },
   { id: 'peace', label: 'Peace', tagline: 'Stillness & trust' },
   { id: 'kindness', label: 'Kindness', tagline: 'Mercy & charity' },
-  { id: 'courage', label: 'Courage', tagline: 'Quiet strength' },
   { id: 'gratitude', label: 'Gratitude', tagline: 'Thanksgiving & praise' },
   { id: 'joy', label: 'Joy', tagline: 'Gladness of heart' },
   { id: 'comfort', label: 'Comfort', tagline: 'Healing & rest' },
 ];
 
-/** Deterministic daily seed from local date so everyone gets a cohesive Daily Featured Verse. */
+/** Deterministic daily seed from local date prioritizing crisp empowering one-liners. */
 export function getDailyFeaturedReel(date: Date = new Date()): CuratedReel {
+  const oneLiners = CURATED_REELS.filter((r) => r.oneLiner);
+  const pool = oneLiners.length > 0 ? oneLiners : CURATED_REELS;
   const dayKey =
     date.getFullYear() * 10000 + (date.getMonth() + 1) * 100 + date.getDate();
-  const idx = dayKey % CURATED_REELS.length;
-  return CURATED_REELS[idx];
+  const idx = dayKey % pool.length;
+  return pool[idx];
 }
 
 /**
  * Builds the "Fresh daily mix":
- * 1. When mood === 'all', pins today's Daily Featured Verse first (unless opening a deep-linked verse).
+ * 1. When mood === 'all', pins today's Daily Featured empowering one-liner first.
  * 2. Places unseen verses ahead of recently seen ones so refreshes feel fresh.
- * 3. Gently boosts moods the reader has liked/saved.
+ * 3. Gently favors empowering one-liners and moods the reader has liked/saved.
  */
 export function buildOrderedFeed(options: {
   mood: MoodId;
@@ -49,9 +52,10 @@ export function buildOrderedFeed(options: {
   const filtered =
     mood === 'all'
       ? [...CURATED_REELS]
-      : CURATED_REELS.filter((r) => r.mood === mood);
+      : mood === 'oneliners'
+        ? CURATED_REELS.filter((r) => r.oneLiner)
+        : CURATED_REELS.filter((r) => r.mood === mood);
 
-  // Deterministic pseudo-random shuffle seeded per session for consistent ordering within a scroll
   const hashScore = (id: string) => {
     let h = sessionSeed;
     for (let i = 0; i < id.length; i++) {
@@ -63,14 +67,16 @@ export function buildOrderedFeed(options: {
   const scored = filtered.map((reel) => {
     const unseenBonus = seenSet.has(reel.id) ? 0 : 2.5;
     const affinityBonus = Math.min(1.6, (moodAffinity[reel.mood] ?? 0) * 0.28);
-    const score = unseenBonus + affinityBonus + hashScore(reel.id);
+    const oneLinerBoost = mood === 'all' && reel.oneLiner ? 0.55 : 0;
+    const score =
+      unseenBonus + affinityBonus + oneLinerBoost + hashScore(reel.id);
     return { reel, score };
   });
 
   scored.sort((a, b) => b.score - a.score);
   const ordered = scored.map((s) => s.reel);
 
-  // Pin Daily Featured Verse at index 0 for the main 'all' feed
+  // Pin Daily Featured empowering one-liner at index 0 for 'all'
   if (mood === 'all') {
     const daily = getDailyFeaturedReel();
     const dailyIdx = ordered.findIndex((r) => r.id === daily.id);

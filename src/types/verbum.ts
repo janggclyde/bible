@@ -6,6 +6,7 @@ export type CalendarRegion = 'philippines' | 'general' | 'usa';
 
 export type MoodId =
   | 'all'
+  | 'oneliners'
   | 'hope'
   | 'peace'
   | 'kindness'
@@ -61,7 +62,8 @@ export interface CuratedReel {
   vulgateChapter: number;
   vulgateVerseStart: number;
   vulgateVerseEnd: number;
-  mood: Exclude<MoodId, 'all'>;
+  mood: Exclude<MoodId, 'all' | 'oneliners'>;
+  oneLiner?: boolean;
   mediaId: string;
   teaser: string;
   citation: Record<TranslationId, string>;
@@ -95,7 +97,7 @@ export interface MassReadingRef {
   verseStart: number;
   verseEnd: number;
   responseRefrain?: string;
-  mood: Exclude<MoodId, 'all'>;
+  mood: Exclude<MoodId, 'all' | 'oneliners'>;
   mediaId: string;
   teaser: string;
   ccc: CccReference[];
